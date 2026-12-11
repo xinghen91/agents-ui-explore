@@ -1,0 +1,1072 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>HiFox 界面可点击内容探索</title>
+<style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--card:#fff;--accent:#0a84ff}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.55 -apple-system,"PingFang SC","Helvetica Neue",sans-serif;background:var(--bg);color:var(--fg)}
+header{position:sticky;top:0;z-index:9;background:rgba(251,251,253,.86);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line);padding:14px 26px}
+h1{margin:0 0 4px;font-size:19px;letter-spacing:-.2px}
+.meta{color:var(--muted);font-size:12.5px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+nav a{text-decoration:none;color:var(--fg);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px}
+nav a em{font-style:normal;color:var(--muted);margin-left:3px}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+main{padding:22px 26px 60px}
+section{margin-bottom:38px}
+h2{font-size:16px;margin:0 0 2px;display:flex;align-items:baseline;gap:10px}
+.cnt{font-size:12px;font-weight:400;color:var(--muted)}
+.url{margin:0 0 14px;color:var(--muted);font-size:12px;font-family:ui-monospace,Menlo,monospace;word-break:break-all}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;background:#f2f2f7}
+.card.overview{grid-column:1/-1}
+.card.overview img{aspect-ratio:auto;max-height:420px;object-fit:contain;object-position:top left}
+.card a{display:block;line-height:0}
+figcaption{padding:8px 10px 10px;display:flex;flex-direction:column;gap:3px;font-size:12px}
+figcaption b{font-weight:600;font-size:12.5px;line-height:1.35;word-break:break-word}
+.no{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.role{color:var(--muted);font-size:11px}
+.res{font-size:11px;color:var(--muted);word-break:break-all}
+.res.jump{color:#0a7f3f} .res.miss{color:#c92a2a} .res.same{color:#8a6d00}
+.noimg{aspect-ratio:16/10;display:grid;place-items:center;color:var(--muted);background:#f2f2f7;font-size:12px}
+footer{padding:0 26px 40px;color:var(--muted);font-size:12px}
+</style></head><body>
+<header>
+<h1>HiFox 界面可点击内容探索</h1>
+<div class="meta">共 332 个可点击项 · 每个都点开过一次并截图 · 绿=发生跳转 / 黄=同页浮层 / 红=未点到</div>
+<nav><a href="#01-收件箱">01-收件箱 <em>29</em></a><a href="#02-我的任务">02-我的任务 <em>27</em></a><a href="#03-小助手">03-小助手 <em>96</em></a><a href="#04-全部Agent">04-全部Agent <em>52</em></a><a href="#05-成员">05-成员 <em>68</em></a><a href="#06-设置">06-设置 <em>32</em></a><a href="#07-对话">07-对话 <em>28</em></a></nav>
+</header>
+<main><section id="01-收件箱">
+<h2>01-收件箱 <span class="cnt">29 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/inbox</p>
+<div class="grid"><figure class="card overview"><a href="01-收件箱/00_页面总览.png" target="_blank"><img loading="lazy" src="01-收件箱/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 01-收件箱 时的完整界面</span></figcaption></figure><figure class="card"><a href="01-收件箱/01_CheckBox_收件箱_79_条未读.png" target="_blank"><img loading="lazy" src="01-收件箱/01_CheckBox_收件箱_79_条未读.png" alt="收件箱_79_条未读"></a>
+<figcaption><span class="no">1</span><b>收件箱_79_条未读</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/02_CheckBox_稍后.png" target="_blank"><img loading="lazy" src="01-收件箱/02_CheckBox_稍后.png" alt="稍后"></a>
+<figcaption><span class="no">2</span><b>稍后</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/03_CheckBox_已清理_32_条.png" target="_blank"><img loading="lazy" src="01-收件箱/03_CheckBox_已清理_32_条.png" alt="已清理_32_条"></a>
+<figcaption><span class="no">3</span><b>已清理_32_条</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/04_PopUpButton_筛选.png" target="_blank"><img loading="lazy" src="01-收件箱/04_PopUpButton_筛选.png" alt="筛选"></a>
+<figcaption><span class="no">4</span><b>筛选</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/05_CheckBox_全部_79.png" target="_blank"><img loading="lazy" src="01-收件箱/05_CheckBox_全部_79.png" alt="全部_79"></a>
+<figcaption><span class="no">5</span><b>全部_79</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/06_CheckBox_重要_66.png" target="_blank"><img loading="lazy" src="01-收件箱/06_CheckBox_重要_66.png" alt="重要_66"></a>
+<figcaption><span class="no">6</span><b>重要_66</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/07_CheckBox_其他_13.png" target="_blank"><img loading="lazy" src="01-收件箱/07_CheckBox_其他_13.png" alt="其他_13"></a>
+<figcaption><span class="no">7</span><b>其他_13</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/08_Button_搜索收件箱.png" target="_blank"><img loading="lazy" src="01-收件箱/08_Button_搜索收件箱.png" alt="搜索收件箱"></a>
+<figcaption><span class="no">8</span><b>搜索收件箱</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/09_Button_XMYXJK-1_监控系统运行日志（每日日更与发布留.png" target="_blank"><img loading="lazy" src="01-收件箱/09_Button_XMYXJK-1_监控系统运行日志（每日日更与发布留.png" alt="XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_成本与利润·阿利"></a>
+<figcaption><span class="no">9</span><b>XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_成本与利润·阿利</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=f9d0870c-248c-42a8-8d35-6a2f9f7cc48f&amp;commentId=b2fe8412-19f0-434d</span></figcaption></figure><figure class="card"><a href="01-收件箱/10_Button_OPS-127_整体规划｜全空间任务重排（产出物驱动.png" target="_blank"><img loading="lazy" src="01-收件箱/10_Button_OPS-127_整体规划｜全空间任务重排（产出物驱动.png" alt="OPS-127_整体规划｜全空间任务重排（产出物驱动·原型口径）"></a>
+<figcaption><span class="no">10</span><b>OPS-127_整体规划｜全空间任务重排（产出物驱动·原型口径）</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=c9b3a2b1-b342-45ae-a60a-78131646ab39&amp;commentId=853e2ad9-70e5-453e</span></figcaption></figure><figure class="card"><a href="01-收件箱/11_Button_OPS-129_【P0_恢复批次】OPS_57_条_.png" target="_blank"><img loading="lazy" src="01-收件箱/11_Button_OPS-129_【P0_恢复批次】OPS_57_条_.png" alt="OPS-129_【P0_恢复批次】OPS_57_条_error_会话逐条重发（239_点"></a>
+<figcaption><span class="no">11</span><b>OPS-129_【P0_恢复批次】OPS_57_条_error_会话逐条重发（239_点</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=82942252-e98c-4c2a-8635-b77b57e8b145&amp;commentId=c37d8d8d-0f3e-4ffb</span></figcaption></figure><figure class="card"><a href="01-收件箱/12_Button_OPS-108_现存量表_风险预警·阿警.png" target="_blank"><img loading="lazy" src="01-收件箱/12_Button_OPS-108_现存量表_风险预警·阿警.png" alt="OPS-108_现存量表_风险预警·阿警"></a>
+<figcaption><span class="no">12</span><b>OPS-108_现存量表_风险预警·阿警</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=e4f97cfe-c36f-47f5-818d-2b3c1fea7260&amp;commentId=c8358512-de57-4c2e</span></figcaption></figure><figure class="card"><a href="01-收件箱/13_Button_ZSCQ-2_知识质检提审｜2026-12-11_每.png" target="_blank"><img loading="lazy" src="01-收件箱/13_Button_ZSCQ-2_知识质检提审｜2026-12-11_每.png" alt="ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）"></a>
+<figcaption><span class="no">13</span><b>ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=0c9e595c-a02b-4e99-a944-0f718db0e6e4&amp;commentId=48709405-e5cc-4936</span></figcaption></figure><figure class="card"><a href="01-收件箱/14_Button_OPS-104_卸货抓拍开始.png" target="_blank"><img loading="lazy" src="01-收件箱/14_Button_OPS-104_卸货抓拍开始.png" alt="OPS-104_卸货抓拍开始"></a>
+<figcaption><span class="no">14</span><b>OPS-104_卸货抓拍开始</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=6f5c9d25-9279-4d93-aca3-db1d35070247&amp;commentId=fa16e586-8b28-4866</span></figcaption></figure><figure class="card"><a href="01-收件箱/15_Button_OPS-109_现存量表_铅笔.png" target="_blank"><img loading="lazy" src="01-收件箱/15_Button_OPS-109_现存量表_铅笔.png" alt="OPS-109_现存量表_铅笔"></a>
+<figcaption><span class="no">15</span><b>OPS-109_现存量表_铅笔</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=5d97f882-01ef-4809-bb87-576a86401f91&amp;commentId=ec588d80-949a-4472</span></figcaption></figure><figure class="card"><a href="01-收件箱/16_Button_OPS-106_卸货抓拍结束_铅笔-02.png" target="_blank"><img loading="lazy" src="01-收件箱/16_Button_OPS-106_卸货抓拍结束_铅笔-02.png" alt="OPS-106_卸货抓拍结束_铅笔-02"></a>
+<figcaption><span class="no">16</span><b>OPS-106_卸货抓拍结束_铅笔-02</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=7827e8ec-0d39-4644-aefd-0315532191da&amp;commentId=e5951d16-c1b7-49bd</span></figcaption></figure><figure class="card"><a href="01-收件箱/17_Button_OPS-83_抓拍结束_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/17_Button_OPS-83_抓拍结束_项目助理·阿项.png" alt="OPS-83_抓拍结束_项目助理·阿项"></a>
+<figcaption><span class="no">17</span><b>OPS-83_抓拍结束_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=673c72ee-ccf7-4abe-8470-bb7733f8458f&amp;commentId=ae0c7524-a6ea-4e6a</span></figcaption></figure><figure class="card"><a href="01-收件箱/18_Button_OPS-96_装货作业_需求分析·阿需.png" target="_blank"><img loading="lazy" src="01-收件箱/18_Button_OPS-96_装货作业_需求分析·阿需.png" alt="OPS-96_装货作业_需求分析·阿需"></a>
+<figcaption><span class="no">18</span><b>OPS-96_装货作业_需求分析·阿需</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=ad6434bd-2110-4851-ae16-3c47113256d8&amp;commentId=a0b4e815-d3d2-4845</span></figcaption></figure><figure class="card"><a href="01-收件箱/19_Button_OPS-97_装货开始_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/19_Button_OPS-97_装货开始_项目助理·阿项.png" alt="OPS-97_装货开始_项目助理·阿项"></a>
+<figcaption><span class="no">19</span><b>OPS-97_装货开始_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=f9c4b1c4-e667-4404-940c-8c2976a3e742&amp;commentId=ea3e3536-44fd-4e28</span></figcaption></figure><figure class="card"><a href="01-收件箱/20_Button_OPS-99_装货结束_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/20_Button_OPS-99_装货结束_项目助理·阿项.png" alt="OPS-99_装货结束_项目助理·阿项"></a>
+<figcaption><span class="no">20</span><b>OPS-99_装货结束_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=2cb010bd-b1e6-432d-a1f6-53605e097011&amp;commentId=789c734d-c7bb-42d1</span></figcaption></figure><figure class="card"><a href="01-收件箱/21_Button_OPS-100_装货抓拍结束_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/21_Button_OPS-100_装货抓拍结束_项目助理·阿项.png" alt="OPS-100_装货抓拍结束_项目助理·阿项"></a>
+<figcaption><span class="no">21</span><b>OPS-100_装货抓拍结束_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=139e764d-d83e-48af-b881-01b1bcf42788&amp;commentId=d0a16c29-ebba-40dc</span></figcaption></figure><figure class="card"><a href="01-收件箱/22_Button_OPS-101_装货作业查询_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/22_Button_OPS-101_装货作业查询_项目助理·阿项.png" alt="OPS-101_装货作业查询_项目助理·阿项"></a>
+<figcaption><span class="no">22</span><b>OPS-101_装货作业查询_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=56bb6c44-ba96-4689-81d8-45acfe71f07c&amp;commentId=9a8044a7-fdbd-46dd</span></figcaption></figure><figure class="card"><a href="01-收件箱/23_Button_OPS-103_卸货开始_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/23_Button_OPS-103_卸货开始_项目助理·阿项.png" alt="OPS-103_卸货开始_项目助理·阿项"></a>
+<figcaption><span class="no">23</span><b>OPS-103_卸货开始_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=c17fcf46-b5dd-4f77-ae1a-dd01fe14115d&amp;commentId=73a65359-bb07-47e6</span></figcaption></figure><figure class="card"><a href="01-收件箱/24_Button_OPS-105_卸货结束_项目助理·阿项.png" target="_blank"><img loading="lazy" src="01-收件箱/24_Button_OPS-105_卸货结束_项目助理·阿项.png" alt="OPS-105_卸货结束_项目助理·阿项"></a>
+<figcaption><span class="no">24</span><b>OPS-105_卸货结束_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=b20d9414-cd4b-41f1-8e8f-28aa843d11aa&amp;commentId=2e74929b-406b-4efe</span></figcaption></figure><figure class="card"><a href="01-收件箱/25_Button_标为未读.png" target="_blank"><img loading="lazy" src="01-收件箱/25_Button_标为未读.png" alt="标为未读"></a>
+<figcaption><span class="no">25</span><b>标为未读</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/26_Group_空.png" target="_blank"><img loading="lazy" src="01-收件箱/26_Group_空.png" alt="空"></a>
+<figcaption><span class="no">26</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=b20d9414-cd4b-41f1-8e8f-28aa843d11aa&amp;commentId=2e74929b-406b-4efe</span></figcaption></figure><figure class="card"><a href="01-收件箱/27_PopUpButton_稍后处理.png" target="_blank"><img loading="lazy" src="01-收件箱/27_PopUpButton_稍后处理.png" alt="稍后处理"></a>
+<figcaption><span class="no">27</span><b>稍后处理</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="01-收件箱/28_Button_OPS-115_周报_W50｜完成_12_76，人天.png" target="_blank"><img loading="lazy" src="01-收件箱/28_Button_OPS-115_周报_W50｜完成_12_76，人天.png" alt="OPS-115_周报_W50｜完成_12_76，人天消耗_41_532_项目助理·阿项"></a>
+<figcaption><span class="no">28</span><b>OPS-115_周报_W50｜完成_12_76，人天消耗_41_532_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=1de2f3fa-d8f3-421d-a8d1-4ef483742d5f&amp;commentId=7c09cd43-1270-4556</span></figcaption></figure><figure class="card"><a href="01-收件箱/29_Button_OPS-121_KR2_项目准时交付率_≥95%_项.png" target="_blank"><img loading="lazy" src="01-收件箱/29_Button_OPS-121_KR2_项目准时交付率_≥95%_项.png" alt="OPS-121_KR2_项目准时交付率_≥95%_项目助理·阿项"></a>
+<figcaption><span class="no">29</span><b>OPS-121_KR2_项目准时交付率_≥95%_项目助理·阿项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/inbox?task=fddd1316-1632-4ebf-a356-576ee8e8ab0d&amp;commentId=761082f1-98d8-4ad5</span></figcaption></figure></div>
+</section><section id="02-我的任务">
+<h2>02-我的任务 <span class="cnt">27 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/my-tasks/created</p>
+<div class="grid"><figure class="card overview"><a href="02-我的任务/00_页面总览.png" target="_blank"><img loading="lazy" src="02-我的任务/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 02-我的任务 时的完整界面</span></figcaption></figure><figure class="card"><a href="02-我的任务/01_PopUpButton_按空间筛选我的任务.png" target="_blank"><img loading="lazy" src="02-我的任务/01_PopUpButton_按空间筛选我的任务.png" alt="按空间筛选我的任务"></a>
+<figcaption><span class="no">1</span><b>按空间筛选我的任务</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="02-我的任务/02_Button_全_部.png" target="_blank"><img loading="lazy" src="02-我的任务/02_Button_全_部.png" alt="全_部"></a>
+<figcaption><span class="no">2</span><b>全_部</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks</span></figcaption></figure><figure class="card"><a href="02-我的任务/03_Button_指派给我的.png" target="_blank"><img loading="lazy" src="02-我的任务/03_Button_指派给我的.png" alt="指派给我的"></a>
+<figcaption><span class="no">3</span><b>指派给我的</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks</span></figcaption></figure><figure class="card"><a href="02-我的任务/04_Button_我创建的.png" target="_blank"><img loading="lazy" src="02-我的任务/04_Button_我创建的.png" alt="我创建的"></a>
+<figcaption><span class="no">4</span><b>我创建的</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="02-我的任务/05_CheckBox_多选.png" target="_blank"><img loading="lazy" src="02-我的任务/05_CheckBox_多选.png" alt="多选"></a>
+<figcaption><span class="no">5</span><b>多选</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="02-我的任务/06_Button_在视图中查找.png" target="_blank"><img loading="lazy" src="02-我的任务/06_Button_在视图中查找.png" alt="在视图中查找"></a>
+<figcaption><span class="no">6</span><b>在视图中查找</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="02-我的任务/07_PopUpButton_筛选.png" target="_blank"><img loading="lazy" src="02-我的任务/07_PopUpButton_筛选.png" alt="筛选"></a>
+<figcaption><span class="no">7</span><b>筛选</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="02-我的任务/08_PopUpButton_空.png" target="_blank"><img loading="lazy" src="02-我的任务/08_PopUpButton_空.png" alt="空"></a>
+<figcaption><span class="no">8</span><b>空</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/09_Button_仪表盘.png" target="_blank"><img loading="lazy" src="02-我的任务/09_Button_仪表盘.png" alt="仪表盘"></a>
+<figcaption><span class="no">9</span><b>仪表盘</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard</span></figcaption></figure><figure class="card"><a href="02-我的任务/10_Button_任务.png" target="_blank"><img loading="lazy" src="02-我的任务/10_Button_任务.png" alt="任务"></a>
+<figcaption><span class="no">10</span><b>任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/11_PopUpButton_列选项.png" target="_blank"><img loading="lazy" src="02-我的任务/11_PopUpButton_列选项.png" alt="列选项"></a>
+<figcaption><span class="no">11</span><b>列选项</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/12_Button_添加任务.png" target="_blank"><img loading="lazy" src="02-我的任务/12_Button_添加任务.png" alt="添加任务"></a>
+<figcaption><span class="no">12</span><b>添加任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/13_Button_X1_XING-16X__CRVM__山东省政府采购.png" target="_blank"><img loading="lazy" src="02-我的任务/13_Button_X1_XING-16X__CRVM__山东省政府采购.png" alt="X1_XING-16X__CRVM__山东省政府采购合同-2026年东营市公共数据汇聚治"></a>
+<figcaption><span class="no">13</span><b>X1_XING-16X__CRVM__山东省政府采购合同-2026年东营市公共数据汇聚治</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/14_Link_X1_XING-16X__CRVM__山东省政府采购.png" target="_blank"><img loading="lazy" src="02-我的任务/14_Link_X1_XING-16X__CRVM__山东省政府采购.png" alt="X1_XING-16X__CRVM__山东省政府采购合同-2026年东营市公共数据汇聚治"></a>
+<figcaption><span class="no">14</span><b>X1_XING-16X__CRVM__山东省政府采购合同-2026年东营市公共数据汇聚治</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/15_Group_空.png" target="_blank"><img loading="lazy" src="02-我的任务/15_Group_空.png" alt="空"></a>
+<figcaption><span class="no">15</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/16_PopUpButton_X1.png" target="_blank"><img loading="lazy" src="02-我的任务/16_PopUpButton_X1.png" alt="X1"></a>
+<figcaption><span class="no">16</span><b>X1</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/17_Button_X1_XING-15X__CRVM__山东德仕化工有.png" target="_blank"><img loading="lazy" src="02-我的任务/17_Button_X1_XING-15X__CRVM__山东德仕化工有.png" alt="X1_XING-15X__CRVM__山东德仕化工有限公司数字化改造服务项目_·_产能部"></a>
+<figcaption><span class="no">17</span><b>X1_XING-15X__CRVM__山东德仕化工有限公司数字化改造服务项目_·_产能部</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/18_Link_X1_XING-15X__CRVM__山东德仕化工有.png" target="_blank"><img loading="lazy" src="02-我的任务/18_Link_X1_XING-15X__CRVM__山东德仕化工有.png" alt="X1_XING-15X__CRVM__山东德仕化工有限公司数字化改造服务项目_·_产能部"></a>
+<figcaption><span class="no">18</span><b>X1_XING-15X__CRVM__山东德仕化工有限公司数字化改造服务项目_·_产能部</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/19_Button_X1_XING-14X__CRVM__项目立项策划变.png" target="_blank"><img loading="lazy" src="02-我的任务/19_Button_X1_XING-14X__CRVM__项目立项策划变.png" alt="X1_XING-14X__CRVM__项目立项策划变更-东营科技职业学院产教融合与校务治"></a>
+<figcaption><span class="no">19</span><b>X1_XING-14X__CRVM__项目立项策划变更-东营科技职业学院产教融合与校务治</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/20_Link_X1_XING-14X__CRVM__项目立项策划变.png" target="_blank"><img loading="lazy" src="02-我的任务/20_Link_X1_XING-14X__CRVM__项目立项策划变.png" alt="X1_XING-14X__CRVM__项目立项策划变更-东营科技职业学院产教融合与校务治"></a>
+<figcaption><span class="no">20</span><b>X1_XING-14X__CRVM__项目立项策划变更-东营科技职业学院产教融合与校务治</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/21_Button_X1_XMYXJK-1_监控系统运行日志（每日日更与.png" target="_blank"><img loading="lazy" src="02-我的任务/21_Button_X1_XMYXJK-1_监控系统运行日志（每日日更与.png" alt="X1_XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_创建于_12月11日"></a>
+<figcaption><span class="no">21</span><b>X1_XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_创建于_12月11日</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/22_Link_X1_XMYXJK-1_监控系统运行日志（每日日更与.png" target="_blank"><img loading="lazy" src="02-我的任务/22_Link_X1_XMYXJK-1_监控系统运行日志（每日日更与.png" alt="X1_XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_创建于_12月11日"></a>
+<figcaption><span class="no">22</span><b>X1_XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_创建于_12月11日</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/23_Button_ZSCQ-3_知识门户｜每日更新与推送（2026-1.png" target="_blank"><img loading="lazy" src="02-我的任务/23_Button_ZSCQ-3_知识门户｜每日更新与推送（2026-1.png" alt="ZSCQ-3_知识门户｜每日更新与推送（2026-12-11）_创建于_12月11日"></a>
+<figcaption><span class="no">23</span><b>ZSCQ-3_知识门户｜每日更新与推送（2026-12-11）_创建于_12月11日</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/24_Link_ZSCQ-3_知识门户｜每日更新与推送（2026-1.png" target="_blank"><img loading="lazy" src="02-我的任务/24_Link_ZSCQ-3_知识门户｜每日更新与推送（2026-1.png" alt="ZSCQ-3_知识门户｜每日更新与推送（2026-12-11）_创建于_12月11日"></a>
+<figcaption><span class="no">24</span><b>ZSCQ-3_知识门户｜每日更新与推送（2026-12-11）_创建于_12月11日</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/25_Button_等你审阅_ZSCQ-2_知识质检提审｜2026-12.png" target="_blank"><img loading="lazy" src="02-我的任务/25_Button_等你审阅_ZSCQ-2_知识质检提审｜2026-12.png" alt="等你审阅_ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）_"></a>
+<figcaption><span class="no">25</span><b>等你审阅_ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）_</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/26_Link_等你审阅_ZSCQ-2_知识质检提审｜2026-12.png" target="_blank"><img loading="lazy" src="02-我的任务/26_Link_等你审阅_ZSCQ-2_知识质检提审｜2026-12.png" alt="等你审阅_ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）_"></a>
+<figcaption><span class="no">26</span><b>等你审阅_ZSCQ-2_知识质检提审｜2026-12-11_每日知识编译批次（7_条）_</b>
+<span class="role">Link</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard（按坐标点击）</span></figcaption></figure><figure class="card"><a href="02-我的任务/27_Button_【P0】模型下线导致_OPS_57_个任务会话报错、.png" target="_blank"><img loading="lazy" src="02-我的任务/27_Button_【P0】模型下线导致_OPS_57_个任务会话报错、.png" alt="【P0】模型下线导致_OPS_57_个任务会话报错、交付停摆_OPS-128_12月11"></a>
+<figcaption><span class="no">27</span><b>【P0】模型下线导致_OPS_57_个任务会话报错、交付停摆_OPS-128_12月11</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/my-tasks/created?view=dashboard&amp;selectedTask=OPS-128</span></figcaption></figure></div>
+</section><section id="03-小助手">
+<h2>03-小助手 <span class="cnt">96 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/assistant?new=1</p>
+<div class="grid"><figure class="card overview"><a href="03-小助手/00_页面总览.png" target="_blank"><img loading="lazy" src="03-小助手/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 03-小助手 时的完整界面</span></figcaption></figure><figure class="card"><a href="03-小助手/01_CheckBox_收件箱_74_条未读.png" target="_blank"><img loading="lazy" src="03-小助手/01_CheckBox_收件箱_74_条未读.png" alt="收件箱_74_条未读"></a>
+<figcaption><span class="no">1</span><b>收件箱_74_条未读</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/02_CheckBox_稍后.png" target="_blank"><img loading="lazy" src="03-小助手/02_CheckBox_稍后.png" alt="稍后"></a>
+<figcaption><span class="no">2</span><b>稍后</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/03_CheckBox_已清理_33_条.png" target="_blank"><img loading="lazy" src="03-小助手/03_CheckBox_已清理_33_条.png" alt="已清理_33_条"></a>
+<figcaption><span class="no">3</span><b>已清理_33_条</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/04_PopUpButton_筛选.png" target="_blank"><img loading="lazy" src="03-小助手/04_PopUpButton_筛选.png" alt="筛选"></a>
+<figcaption><span class="no">4</span><b>筛选</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/05_CheckBox_全部_74.png" target="_blank"><img loading="lazy" src="03-小助手/05_CheckBox_全部_74.png" alt="全部_74"></a>
+<figcaption><span class="no">5</span><b>全部_74</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/06_CheckBox_重要_63.png" target="_blank"><img loading="lazy" src="03-小助手/06_CheckBox_重要_63.png" alt="重要_63"></a>
+<figcaption><span class="no">6</span><b>重要_63</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/07_CheckBox_其他_11.png" target="_blank"><img loading="lazy" src="03-小助手/07_CheckBox_其他_11.png" alt="其他_11"></a>
+<figcaption><span class="no">7</span><b>其他_11</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/08_Button_搜索收件箱.png" target="_blank"><img loading="lazy" src="03-小助手/08_Button_搜索收件箱.png" alt="搜索收件箱"></a>
+<figcaption><span class="no">8</span><b>搜索收件箱</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/09_Button_CRVM_新待办同步到我的任务.png" target="_blank"><img loading="lazy" src="03-小助手/09_Button_CRVM_新待办同步到我的任务.png" alt="CRVM_新待办同步到我的任务"></a>
+<figcaption><span class="no">9</span><b>CRVM_新待办同步到我的任务</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/10_Button_OPS-129_【P0_恢复批次】OPS_57_条_.png" target="_blank"><img loading="lazy" src="03-小助手/10_Button_OPS-129_【P0_恢复批次】OPS_57_条_.png" alt="OPS-129_【P0_恢复批次】OPS_57_条_error_会话逐条重发（239_点"></a>
+<figcaption><span class="no">10</span><b>OPS-129_【P0_恢复批次】OPS_57_条_error_会话逐条重发（239_点</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/11_Button_XMYXJK-1_监控系统运行日志（每日日更与发布留.png" target="_blank"><img loading="lazy" src="03-小助手/11_Button_XMYXJK-1_监控系统运行日志（每日日更与发布留.png" alt="XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_风险预警·阿警"></a>
+<figcaption><span class="no">11</span><b>XMYXJK-1_监控系统运行日志（每日日更与发布留痕）_风险预警·阿警</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/12_Button_OPS-48_客户管理.png" target="_blank"><img loading="lazy" src="03-小助手/12_Button_OPS-48_客户管理.png" alt="OPS-48_客户管理"></a>
+<figcaption><span class="no">12</span><b>OPS-48_客户管理</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/13_Button_OPS-22_位置信息.png" target="_blank"><img loading="lazy" src="03-小助手/13_Button_OPS-22_位置信息.png" alt="OPS-22_位置信息"></a>
+<figcaption><span class="no">13</span><b>OPS-22_位置信息</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/task/OPS-22?runId=b27d13e3-b943-4a74-bdf5-ca21754b31f4</span></figcaption></figure><figure class="card"><a href="03-小助手/14_Button_OPS-72_仓库管理.png" target="_blank"><img loading="lazy" src="03-小助手/14_Button_OPS-72_仓库管理.png" alt="OPS-72_仓库管理"></a>
+<figcaption><span class="no">14</span><b>OPS-72_仓库管理</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/15_Button_OPS-127_整体规划｜全空间任务重排（产出物驱动.png" target="_blank"><img loading="lazy" src="03-小助手/15_Button_OPS-127_整体规划｜全空间任务重排（产出物驱动.png" alt="OPS-127_整体规划｜全空间任务重排（产出物驱动·原型口径）"></a>
+<figcaption><span class="no">15</span><b>OPS-127_整体规划｜全空间任务重排（产出物驱动·原型口径）</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/16_Button_OPS-65_采购到货.png" target="_blank"><img loading="lazy" src="03-小助手/16_Button_OPS-65_采购到货.png" alt="OPS-65_采购到货"></a>
+<figcaption><span class="no">16</span><b>OPS-65_采购到货</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/17_Button_OPS-74_入库业务.png" target="_blank"><img loading="lazy" src="03-小助手/17_Button_OPS-74_入库业务.png" alt="OPS-74_入库业务"></a>
+<figcaption><span class="no">17</span><b>OPS-74_入库业务</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/18_Button_OPS-69_标签模板.png" target="_blank"><img loading="lazy" src="03-小助手/18_Button_OPS-69_标签模板.png" alt="OPS-69_标签模板"></a>
+<figcaption><span class="no">18</span><b>OPS-69_标签模板</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/19_Button_OPS-57_生产订单.png" target="_blank"><img loading="lazy" src="03-小助手/19_Button_OPS-57_生产订单.png" alt="OPS-57_生产订单"></a>
+<figcaption><span class="no">19</span><b>OPS-57_生产订单</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/20_Button_OPS-82_自动退出.png" target="_blank"><img loading="lazy" src="03-小助手/20_Button_OPS-82_自动退出.png" alt="OPS-82_自动退出"></a>
+<figcaption><span class="no">20</span><b>OPS-82_自动退出</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/21_Button_OPS-71_标签打印.png" target="_blank"><img loading="lazy" src="03-小助手/21_Button_OPS-71_标签打印.png" alt="OPS-71_标签打印"></a>
+<figcaption><span class="no">21</span><b>OPS-71_标签打印</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/22_Button_OPS-86_快捷登录.png" target="_blank"><img loading="lazy" src="03-小助手/22_Button_OPS-86_快捷登录.png" alt="OPS-86_快捷登录"></a>
+<figcaption><span class="no">22</span><b>OPS-86_快捷登录</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/23_Button_OPS-54_销售发货单.png" target="_blank"><img loading="lazy" src="03-小助手/23_Button_OPS-54_销售发货单.png" alt="OPS-54_销售发货单"></a>
+<figcaption><span class="no">23</span><b>OPS-54_销售发货单</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/24_Button_OPS-58_生产作业.png" target="_blank"><img loading="lazy" src="03-小助手/24_Button_OPS-58_生产作业.png" alt="OPS-58_生产作业"></a>
+<figcaption><span class="no">24</span><b>OPS-58_生产作业</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/25_Button_OPS-84_入库记录查询.png" target="_blank"><img loading="lazy" src="03-小助手/25_Button_OPS-84_入库记录查询.png" alt="OPS-84_入库记录查询"></a>
+<figcaption><span class="no">25</span><b>OPS-84_入库记录查询</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/26_Button_OPS-52_销售订单.png" target="_blank"><img loading="lazy" src="03-小助手/26_Button_OPS-52_销售订单.png" alt="OPS-52_销售订单"></a>
+<figcaption><span class="no">26</span><b>OPS-52_销售订单</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/27_Button_关闭.png" target="_blank"><img loading="lazy" src="03-小助手/27_Button_关闭.png" alt="关闭"></a>
+<figcaption><span class="no">27</span><b>关闭</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/28_PopUpButton_未读_开始新会话.png" target="_blank"><img loading="lazy" src="03-小助手/28_PopUpButton_未读_开始新会话.png" alt="未读_开始新会话"></a>
+<figcaption><span class="no">28</span><b>未读_开始新会话</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/29_Group_空.png" target="_blank"><img loading="lazy" src="03-小助手/29_Group_空.png" alt="空"></a>
+<figcaption><span class="no">29</span><b>空</b>
+<span class="role">Group</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/30_Button_开始新会话.png" target="_blank"><img loading="lazy" src="03-小助手/30_Button_开始新会话.png" alt="开始新会话"></a>
+<figcaption><span class="no">30</span><b>开始新会话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=2eec850d-847b-4ca6-9438-9048b524ee20</span></figcaption></figure><figure class="card"><a href="03-小助手/31_PopUpButton_更多操作.png" target="_blank"><img loading="lazy" src="03-小助手/31_PopUpButton_更多操作.png" alt="更多操作"></a>
+<figcaption><span class="no">31</span><b>更多操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/32_Button_设置.png" target="_blank"><img loading="lazy" src="03-小助手/32_Button_设置.png" alt="设置"></a>
+<figcaption><span class="no">32</span><b>设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/assistant?new=1&amp;agentSettings=2eec850d-847b-4ca6-9438-9048b524ee20</span></figcaption></figure><figure class="card"><a href="03-小助手/33_CheckBox_Agent_查看、创建或调整_Agent.png" target="_blank"><img loading="lazy" src="03-小助手/33_CheckBox_Agent_查看、创建或调整_Agent.png" alt="Agent_查看、创建或调整_Agent"></a>
+<figcaption><span class="no">33</span><b>Agent_查看、创建或调整_Agent</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/34_CheckBox_任务_查看、创建或修改任务.png" target="_blank"><img loading="lazy" src="03-小助手/34_CheckBox_任务_查看、创建或修改任务.png" alt="任务_查看、创建或修改任务"></a>
+<figcaption><span class="no">34</span><b>任务_查看、创建或修改任务</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/35_TextArea_你想处理什么？.png" target="_blank"><img loading="lazy" src="03-小助手/35_TextArea_你想处理什么？.png" alt="你想处理什么？"></a>
+<figcaption><span class="no">35</span><b>你想处理什么？</b>
+<span class="role">TextArea</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/36_PopUpButton_添加附件.png" target="_blank"><img loading="lazy" src="03-小助手/36_PopUpButton_添加附件.png" alt="添加附件"></a>
+<figcaption><span class="no">36</span><b>添加附件</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/37_PopUpButton_Runtime.png" target="_blank"><img loading="lazy" src="03-小助手/37_PopUpButton_Runtime.png" alt="Runtime"></a>
+<figcaption><span class="no">37</span><b>Runtime</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/38_PopUpButton_工作目录.png" target="_blank"><img loading="lazy" src="03-小助手/38_PopUpButton_工作目录.png" alt="工作目录"></a>
+<figcaption><span class="no">38</span><b>工作目录</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/39_PopUpButton_权限模式.png" target="_blank"><img loading="lazy" src="03-小助手/39_PopUpButton_权限模式.png" alt="权限模式"></a>
+<figcaption><span class="no">39</span><b>权限模式</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/40_ComboBox_本对话使用的模型.png" target="_blank"><img loading="lazy" src="03-小助手/40_ComboBox_本对话使用的模型.png" alt="本对话使用的模型"></a>
+<figcaption><span class="no">40</span><b>本对话使用的模型</b>
+<span class="role">ComboBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/41_PopUpButton_快捷回复.png" target="_blank"><img loading="lazy" src="03-小助手/41_PopUpButton_快捷回复.png" alt="快捷回复"></a>
+<figcaption><span class="no">41</span><b>快捷回复</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/42_Button_发送消息.png" target="_blank"><img loading="lazy" src="03-小助手/42_Button_发送消息.png" alt="发送消息"></a>
+<figcaption><span class="no">42</span><b>发送消息</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/67dd0a90-1e9e-463c-b9ae-3f34f46e0d35（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/43_Link_OPS-21.png" target="_blank"><img loading="lazy" src="03-小助手/43_Link_OPS-21.png" alt="OPS-21"></a>
+<figcaption><span class="no">43</span><b>OPS-21</b>
+<span class="role">Link</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/44_Button_OPS-22.png" target="_blank"><img loading="lazy" src="03-小助手/44_Button_OPS-22.png" alt="OPS-22"></a>
+<figcaption><span class="no">44</span><b>OPS-22</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/45_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="03-小助手/45_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">45</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/46_Button_转发至会话.png" target="_blank"><img loading="lazy" src="03-小助手/46_Button_转发至会话.png" alt="转发至会话"></a>
+<figcaption><span class="no">46</span><b>转发至会话</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/47_Button_复制链接.png" target="_blank"><img loading="lazy" src="03-小助手/47_Button_复制链接.png" alt="复制链接"></a>
+<figcaption><span class="no">47</span><b>复制链接</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/48_RadioButton_动态_7.png" target="_blank"><img loading="lazy" src="03-小助手/48_RadioButton_动态_7.png" alt="动态_7"></a>
+<figcaption><span class="no">48</span><b>动态_7</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/49_RadioButton_对话记录_4.png" target="_blank"><img loading="lazy" src="03-小助手/49_RadioButton_对话记录_4.png" alt="对话记录_4"></a>
+<figcaption><span class="no">49</span><b>对话记录_4</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/50_Button_展_开.png" target="_blank"><img loading="lazy" src="03-小助手/50_Button_展_开.png" alt="展_开"></a>
+<figcaption><span class="no">50</span><b>展_开</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/51_PopUpButton_添加表情反应.png" target="_blank"><img loading="lazy" src="03-小助手/51_PopUpButton_添加表情反应.png" alt="添加表情反应"></a>
+<figcaption><span class="no">51</span><b>添加表情反应</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/52_TextArea_回复.png" target="_blank"><img loading="lazy" src="03-小助手/52_TextArea_回复.png" alt="回复"></a>
+<figcaption><span class="no">52</span><b>回复</b>
+<span class="role">TextArea</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/53_Button_添加附件.png" target="_blank"><img loading="lazy" src="03-小助手/53_Button_添加附件.png" alt="添加附件"></a>
+<figcaption><span class="no">53</span><b>添加附件</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/54_Button_提交回复.png" target="_blank"><img loading="lazy" src="03-小助手/54_Button_提交回复.png" alt="提交回复"></a>
+<figcaption><span class="no">54</span><b>提交回复</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/55_PopUpButton_空.png" target="_blank"><img loading="lazy" src="03-小助手/55_PopUpButton_空.png" alt="空"></a>
+<figcaption><span class="no">55</span><b>空</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/56_Button_空.png" target="_blank"><img loading="lazy" src="03-小助手/56_Button_空.png" alt="空"></a>
+<figcaption><span class="no">56</span><b>空</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/57_Link_OPS-22.png" target="_blank"><img loading="lazy" src="03-小助手/57_Link_OPS-22.png" alt="OPS-22"></a>
+<figcaption><span class="no">57</span><b>OPS-22</b>
+<span class="role">Link</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/58_TextArea_评论.png" target="_blank"><img loading="lazy" src="03-小助手/58_TextArea_评论.png" alt="评论"></a>
+<figcaption><span class="no">58</span><b>评论</b>
+<span class="role">TextArea</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/59_Button_提交评论.png" target="_blank"><img loading="lazy" src="03-小助手/59_Button_提交评论.png" alt="提交评论"></a>
+<figcaption><span class="no">59</span><b>提交评论</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/60_PopUpButton_召唤_Agent.png" target="_blank"><img loading="lazy" src="03-小助手/60_PopUpButton_召唤_Agent.png" alt="召唤_Agent"></a>
+<figcaption><span class="no">60</span><b>召唤_Agent</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/61_CheckBox_X1_铅笔_·_完成_OPS-22_任务并回复评论_.png" target="_blank"><img loading="lazy" src="03-小助手/61_CheckBox_X1_铅笔_·_完成_OPS-22_任务并回复评论_.png" alt="X1_铅笔_·_完成_OPS-22_任务并回复评论_OPS-22"></a>
+<figcaption><span class="no">61</span><b>X1_铅笔_·_完成_OPS-22_任务并回复评论_OPS-22</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/62_CheckBox_X1_铅笔-01_·_只处理_OPS-22_这一个任.png" target="_blank"><img loading="lazy" src="03-小助手/62_CheckBox_X1_铅笔-01_·_只处理_OPS-22_这一个任.png" alt="X1_铅笔-01_·_只处理_OPS-22_这一个任务。先读任务正文，直接完成代码_文档"></a>
+<figcaption><span class="no">62</span><b>X1_铅笔-01_·_只处理_OPS-22_这一个任务。先读任务正文，直接完成代码_文档</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/63_Group_状态操作.png" target="_blank"><img loading="lazy" src="03-小助手/63_Group_状态操作.png" alt="状态操作"></a>
+<figcaption><span class="no">63</span><b>状态操作</b>
+<span class="role">Group</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/64_CheckBox_X1_铅笔_·_Test_收到，连接正常。我是栈师，.png" target="_blank"><img loading="lazy" src="03-小助手/64_CheckBox_X1_铅笔_·_Test_收到，连接正常。我是栈师，.png" alt="X1_铅笔_·_Test_收到，连接正常。我是栈师，随时可以开工——需要我查看当前任务上"></a>
+<figcaption><span class="no">64</span><b>X1_铅笔_·_Test_收到，连接正常。我是栈师，随时可以开工——需要我查看当前任务上</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/65_Button_更多_(1).png" target="_blank"><img loading="lazy" src="03-小助手/65_Button_更多_(1).png" alt="更多_(1)"></a>
+<figcaption><span class="no">65</span><b>更多_(1)</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/66_Button_属性.png" target="_blank"><img loading="lazy" src="03-小助手/66_Button_属性.png" alt="属性"></a>
+<figcaption><span class="no">66</span><b>属性</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/67_Button_收起属性侧栏.png" target="_blank"><img loading="lazy" src="03-小助手/67_Button_收起属性侧栏.png" alt="收起属性侧栏"></a>
+<figcaption><span class="no">67</span><b>收起属性侧栏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/68_PopUpButton_需求分析·阿需_-_需求分析助手.png" target="_blank"><img loading="lazy" src="03-小助手/68_PopUpButton_需求分析·阿需_-_需求分析助手.png" alt="需求分析·阿需_-_需求分析助手"></a>
+<figcaption><span class="no">68</span><b>需求分析·阿需_-_需求分析助手</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/69_PopUpButton_进行中.png" target="_blank"><img loading="lazy" src="03-小助手/69_PopUpButton_进行中.png" alt="进行中"></a>
+<figcaption><span class="no">69</span><b>进行中</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/70_PopUpButton_无优先级.png" target="_blank"><img loading="lazy" src="03-小助手/70_PopUpButton_无优先级.png" alt="无优先级"></a>
+<figcaption><span class="no">70</span><b>无优先级</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/71_PopUpButton_更改估时。当前已选择_0m.png" target="_blank"><img loading="lazy" src="03-小助手/71_PopUpButton_更改估时。当前已选择_0m.png" alt="更改估时。当前已选择_0m"></a>
+<figcaption><span class="no">71</span><b>更改估时。当前已选择_0m</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/72_PopUpButton_2026-W50_交付冲刺.png" target="_blank"><img loading="lazy" src="03-小助手/72_PopUpButton_2026-W50_交付冲刺.png" alt="2026-W50_交付冲刺"></a>
+<figcaption><span class="no">72</span><b>2026-W50_交付冲刺</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/73_Group_更改或添加标签.png" target="_blank"><img loading="lazy" src="03-小助手/73_Group_更改或添加标签.png" alt="更改或添加标签"></a>
+<figcaption><span class="no">73</span><b>更改或添加标签</b>
+<span class="role">Group</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/74_Button_更改或添加标签.png" target="_blank"><img loading="lazy" src="03-小助手/74_Button_更改或添加标签.png" alt="更改或添加标签"></a>
+<figcaption><span class="no">74</span><b>更改或添加标签</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/75_PopUpButton_12月26日.png" target="_blank"><img loading="lazy" src="03-小助手/75_PopUpButton_12月26日.png" alt="12月26日"></a>
+<figcaption><span class="no">75</span><b>12月26日</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/76_PopUpButton_更多属性.png" target="_blank"><img loading="lazy" src="03-小助手/76_PopUpButton_更多属性.png" alt="更多属性"></a>
+<figcaption><span class="no">76</span><b>更多属性</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/77_Button_专项.png" target="_blank"><img loading="lazy" src="03-小助手/77_Button_专项.png" alt="专项"></a>
+<figcaption><span class="no">77</span><b>专项</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/78_PopUpButton_加入专项.png" target="_blank"><img loading="lazy" src="03-小助手/78_PopUpButton_加入专项.png" alt="加入专项"></a>
+<figcaption><span class="no">78</span><b>加入专项</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/79_Button_父任务.png" target="_blank"><img loading="lazy" src="03-小助手/79_Button_父任务.png" alt="父任务"></a>
+<figcaption><span class="no">79</span><b>父任务</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/80_CheckBox_X1_铅笔_·_完成_OPS-22_任务并回复评论.png" target="_blank"><img loading="lazy" src="03-小助手/80_CheckBox_X1_铅笔_·_完成_OPS-22_任务并回复评论.png" alt="X1_铅笔_·_完成_OPS-22_任务并回复评论"></a>
+<figcaption><span class="no">80</span><b>X1_铅笔_·_完成_OPS-22_任务并回复评论</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/81_CheckBox_X1_铅笔-01_·_只处理_OPS-22_这一个任.png" target="_blank"><img loading="lazy" src="03-小助手/81_CheckBox_X1_铅笔-01_·_只处理_OPS-22_这一个任.png" alt="X1_铅笔-01_·_只处理_OPS-22_这一个任务。先读任务正文，直接完成代码_文档"></a>
+<figcaption><span class="no">81</span><b>X1_铅笔-01_·_只处理_OPS-22_这一个任务。先读任务正文，直接完成代码_文档</b>
+<span class="role">CheckBox</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/82_PopUpButton_更多_(2).png" target="_blank"><img loading="lazy" src="03-小助手/82_PopUpButton_更多_(2).png" alt="更多_(2)"></a>
+<figcaption><span class="no">82</span><b>更多_(2)</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/83_Button_关闭_AI_面板.png" target="_blank"><img loading="lazy" src="03-小助手/83_Button_关闭_AI_面板.png" alt="关闭_AI_面板"></a>
+<figcaption><span class="no">83</span><b>关闭_AI_面板</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="03-小助手/84_Button_打开产物侧栏.png" target="_blank"><img loading="lazy" src="03-小助手/84_Button_打开产物侧栏.png" alt="打开产物侧栏"></a>
+<figcaption><span class="no">84</span><b>打开产物侧栏</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/assistant?new=1&amp;agentSettings=2eec850d-847b-4ca6-9438-9048b524ee20（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/85_Button_编辑文件、运行命令_等_5_项操作.png" target="_blank"><img loading="lazy" src="03-小助手/85_Button_编辑文件、运行命令_等_5_项操作.png" alt="编辑文件、运行命令_等_5_项操作"></a>
+<figcaption><span class="no">85</span><b>编辑文件、运行命令_等_5_项操作</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/86_PopUpButton_原始数据.png" target="_blank"><img loading="lazy" src="03-小助手/86_PopUpButton_原始数据.png" alt="原始数据"></a>
+<figcaption><span class="no">86</span><b>原始数据</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/87_Button_编辑文件、运行命令_等_6_项操作.png" target="_blank"><img loading="lazy" src="03-小助手/87_Button_编辑文件、运行命令_等_6_项操作.png" alt="编辑文件、运行命令_等_6_项操作"></a>
+<figcaption><span class="no">87</span><b>编辑文件、运行命令_等_6_项操作</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/88_Button_编辑文件、运行命令_等_4_项操作.png" target="_blank"><img loading="lazy" src="03-小助手/88_Button_编辑文件、运行命令_等_4_项操作.png" alt="编辑文件、运行命令_等_4_项操作"></a>
+<figcaption><span class="no">88</span><b>编辑文件、运行命令_等_4_项操作</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/89_Button_Git_操作：暂存变更、运行_HiFox_CLI：推.png" target="_blank"><img loading="lazy" src="03-小助手/89_Button_Git_操作：暂存变更、运行_HiFox_CLI：推.png" alt="Git_操作：暂存变更、运行_HiFox_CLI：推送仓库_等_6_项操作"></a>
+<figcaption><span class="no">89</span><b>Git_操作：暂存变更、运行_HiFox_CLI：推送仓库_等_6_项操作</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/90_Button_复制_Agent_回复.png" target="_blank"><img loading="lazy" src="03-小助手/90_Button_复制_Agent_回复.png" alt="复制_Agent_回复"></a>
+<figcaption><span class="no">90</span><b>复制_Agent_回复</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/91_Button_引用.png" target="_blank"><img loading="lazy" src="03-小助手/91_Button_引用.png" alt="引用"></a>
+<figcaption><span class="no">91</span><b>引用</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/92_Button_分享.png" target="_blank"><img loading="lazy" src="03-小助手/92_Button_分享.png" alt="分享"></a>
+<figcaption><span class="no">92</span><b>分享</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/93_Button_派生新分支.png" target="_blank"><img loading="lazy" src="03-小助手/93_Button_派生新分支.png" alt="派生新分支"></a>
+<figcaption><span class="no">93</span><b>派生新分支</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/94_TextArea_编辑器.png" target="_blank"><img loading="lazy" src="03-小助手/94_TextArea_编辑器.png" alt="编辑器"></a>
+<figcaption><span class="no">94</span><b>编辑器</b>
+<span class="role">TextArea</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/95_Button_工作目录.png" target="_blank"><img loading="lazy" src="03-小助手/95_Button_工作目录.png" alt="工作目录"></a>
+<figcaption><span class="no">95</span><b>工作目录</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="03-小助手/96_PopUpButton_已用上下文_18%（182.9k___996.1k_.png" target="_blank"><img loading="lazy" src="03-小助手/96_PopUpButton_已用上下文_18%（182.9k___996.1k_.png" alt="已用上下文_18%（182.9k___996.1k_Token）"></a>
+<figcaption><span class="no">96</span><b>已用上下文_18%（182.9k___996.1k_Token）</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure></div>
+</section><section id="04-全部Agent">
+<h2>04-全部Agent <span class="cnt">52 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/agents</p>
+<div class="grid"><figure class="card overview"><a href="04-全部Agent/00_页面总览.png" target="_blank"><img loading="lazy" src="04-全部Agent/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 04-全部Agent 时的完整界面</span></figcaption></figure><figure class="card"><a href="04-全部Agent/01_PopUpButton_更多.png" target="_blank"><img loading="lazy" src="04-全部Agent/01_PopUpButton_更多.png" alt="更多"></a>
+<figcaption><span class="no">1</span><b>更多</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/02_Button_创建小队.png" target="_blank"><img loading="lazy" src="04-全部Agent/02_Button_创建小队.png" alt="创建小队"></a>
+<figcaption><span class="no">2</span><b>创建小队</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/03_Button_创建_Agent.png" target="_blank"><img loading="lazy" src="04-全部Agent/03_Button_创建_Agent.png" alt="创建_Agent"></a>
+<figcaption><span class="no">3</span><b>创建_Agent</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/04_RadioButton_全部.png" target="_blank"><img loading="lazy" src="04-全部Agent/04_RadioButton_全部.png" alt="全部"></a>
+<figcaption><span class="no">4</span><b>全部</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/05_RadioButton_Agent.png" target="_blank"><img loading="lazy" src="04-全部Agent/05_RadioButton_Agent.png" alt="Agent"></a>
+<figcaption><span class="no">5</span><b>Agent</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/06_RadioButton_小队.png" target="_blank"><img loading="lazy" src="04-全部Agent/06_RadioButton_小队.png" alt="小队"></a>
+<figcaption><span class="no">6</span><b>小队</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/07_RadioButton_我的.png" target="_blank"><img loading="lazy" src="04-全部Agent/07_RadioButton_我的.png" alt="我的"></a>
+<figcaption><span class="no">7</span><b>我的</b>
+<span class="role">RadioButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/08_TextField_搜索_Agent_或小队.png" target="_blank"><img loading="lazy" src="04-全部Agent/08_TextField_搜索_Agent_或小队.png" alt="搜索_Agent_或小队"></a>
+<figcaption><span class="no">8</span><b>搜索_Agent_或小队</b>
+<span class="role">TextField</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/09_Button_置顶_(4).png" target="_blank"><img loading="lazy" src="04-全部Agent/09_Button_置顶_(4).png" alt="置顶_(4)"></a>
+<figcaption><span class="no">9</span><b>置顶_(4)</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/10_Button_工作空间_(16).png" target="_blank"><img loading="lazy" src="04-全部Agent/10_Button_工作空间_(16).png" alt="工作空间_(16)"></a>
+<figcaption><span class="no">10</span><b>工作空间_(16)</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?crewSettings=8d102534-47fb-42df-93c6-b03743634aae</span></figcaption></figure><figure class="card"><a href="04-全部Agent/11_Button_项目空间-远联化工_(19).png" target="_blank"><img loading="lazy" src="04-全部Agent/11_Button_项目空间-远联化工_(19).png" alt="项目空间-远联化工_(19)"></a>
+<figcaption><span class="no">11</span><b>项目空间-远联化工_(19)</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/12_Button_项目运行监控_(14).png" target="_blank"><img loading="lazy" src="04-全部Agent/12_Button_项目运行监控_(14).png" alt="项目运行监控_(14)"></a>
+<figcaption><span class="no">12</span><b>项目运行监控_(14)</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/13_Button_日常巡检小队_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/13_Button_日常巡检小队_设置.png" alt="日常巡检小队_设置"></a>
+<figcaption><span class="no">13</span><b>日常巡检小队_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/14_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/14_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">14</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8d102534-47fb-42df-93c6-b03743634aae</span></figcaption></figure><figure class="card"><a href="04-全部Agent/15_Button_从收藏移除.png" target="_blank"><img loading="lazy" src="04-全部Agent/15_Button_从收藏移除.png" alt="从收藏移除"></a>
+<figcaption><span class="no">15</span><b>从收藏移除</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/16_PopUpButton_小队操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/16_PopUpButton_小队操作.png" alt="小队操作"></a>
+<figcaption><span class="no">16</span><b>小队操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/17_Button_异常处置小队_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/17_Button_异常处置小队_设置.png" alt="异常处置小队_设置"></a>
+<figcaption><span class="no">17</span><b>异常处置小队_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/18_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/18_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">18</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8d102534-47fb-42df-93c6-b03743634aae</span></figcaption></figure><figure class="card"><a href="04-全部Agent/19_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/19_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">19</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/20_PopUpButton_小队操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/20_PopUpButton_小队操作.png" alt="小队操作"></a>
+<figcaption><span class="no">20</span><b>小队操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/21_Button_资源利润复盘小队_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/21_Button_资源利润复盘小队_设置.png" alt="资源利润复盘小队_设置"></a>
+<figcaption><span class="no">21</span><b>资源利润复盘小队_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/22_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/22_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">22</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8d102534-47fb-42df-93c6-b03743634aae</span></figcaption></figure><figure class="card"><a href="04-全部Agent/23_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/23_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">23</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/24_PopUpButton_小队操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/24_PopUpButton_小队操作.png" alt="小队操作"></a>
+<figcaption><span class="no">24</span><b>小队操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/25_Button_监控系统研发小队_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/25_Button_监控系统研发小队_设置.png" alt="监控系统研发小队_设置"></a>
+<figcaption><span class="no">25</span><b>监控系统研发小队_设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?crewSettings=6894043e-55bc-4d72-b7cd-8ee99f90117e</span></figcaption></figure><figure class="card"><a href="04-全部Agent/26_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/26_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">26</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=6a59cabd-85e0-4744-ac25-4b0ddb889723</span></figcaption></figure><figure class="card"><a href="04-全部Agent/27_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/27_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">27</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/28_PopUpButton_小队操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/28_PopUpButton_小队操作.png" alt="小队操作"></a>
+<figcaption><span class="no">28</span><b>小队操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/29_Button_运行总控·阿控_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/29_Button_运行总控·阿控_设置.png" alt="运行总控·阿控_设置"></a>
+<figcaption><span class="no">29</span><b>运行总控·阿控_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/30_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/30_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">30</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=f440ee53-5b17-446e-aba9-7032a6728a10</span></figcaption></figure><figure class="card"><a href="04-全部Agent/31_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/31_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">31</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/32_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/32_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">32</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/33_Button_进度与里程碑·阿进_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/33_Button_进度与里程碑·阿进_设置.png" alt="进度与里程碑·阿进_设置"></a>
+<figcaption><span class="no">33</span><b>进度与里程碑·阿进_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/34_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/34_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">34</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=4e37daec-f139-4add-aef8-632a05dd9bb9</span></figcaption></figure><figure class="card"><a href="04-全部Agent/35_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/35_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">35</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/36_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/36_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">36</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/37_Button_资源与人员配备·阿配_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/37_Button_资源与人员配备·阿配_设置.png" alt="资源与人员配备·阿配_设置"></a>
+<figcaption><span class="no">37</span><b>资源与人员配备·阿配_设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?crewSettings=8a41a125-fcf0-48eb-af67-cb1f9d130bd4（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/38_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/38_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">38</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=4e37daec-f139-4add-aef8-632a05dd9bb9</span></figcaption></figure><figure class="card"><a href="04-全部Agent/39_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/39_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">39</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/40_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/40_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">40</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/41_Button_成本与利润·阿利_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/41_Button_成本与利润·阿利_设置.png" alt="成本与利润·阿利_设置"></a>
+<figcaption><span class="no">41</span><b>成本与利润·阿利_设置</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/42_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/42_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">42</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=4e37daec-f139-4add-aef8-632a05dd9bb9</span></figcaption></figure><figure class="card"><a href="04-全部Agent/43_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/43_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">43</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/44_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/44_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">44</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/45_Button_风险预警·阿警_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/45_Button_风险预警·阿警_设置.png" alt="风险预警·阿警_设置"></a>
+<figcaption><span class="no">45</span><b>风险预警·阿警_设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?crewSettings=8a41a125-fcf0-48eb-af67-cb1f9d130bd4（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/46_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/46_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">46</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=4e37daec-f139-4add-aef8-632a05dd9bb9</span></figcaption></figure><figure class="card"><a href="04-全部Agent/47_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/47_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">47</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?crewSettings=8a41a125-fcf0-48eb-af67-cb1f9d130bd4（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/48_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/48_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">48</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/49_Button_质量与交付·阿质_设置.png" target="_blank"><img loading="lazy" src="04-全部Agent/49_Button_质量与交付·阿质_设置.png" alt="质量与交付·阿质_设置"></a>
+<figcaption><span class="no">49</span><b>质量与交付·阿质_设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?agentSettings=3aa70bcc-b4a3-4564-98b5-608be9e32550（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/50_Button_对话.png" target="_blank"><img loading="lazy" src="04-全部Agent/50_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">50</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=4e37daec-f139-4add-aef8-632a05dd9bb9</span></figcaption></figure><figure class="card"><a href="04-全部Agent/51_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="04-全部Agent/51_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">51</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/agents?agentSettings=3aa70bcc-b4a3-4564-98b5-608be9e32550（按坐标点击）</span></figcaption></figure><figure class="card"><a href="04-全部Agent/52_PopUpButton_行操作.png" target="_blank"><img loading="lazy" src="04-全部Agent/52_PopUpButton_行操作.png" alt="行操作"></a>
+<figcaption><span class="no">52</span><b>行操作</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure></div>
+</section><section id="05-成员">
+<h2>05-成员 <span class="cnt">68 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/people?contact=group%3Aagents-all&amp;agentSettings=14d10328-0b54-4887-a5b2-386bf6964b4d</p>
+<div class="grid"><figure class="card overview"><a href="05-成员/00_页面总览.png" target="_blank"><img loading="lazy" src="05-成员/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 05-成员 时的完整界面</span></figcaption></figure><figure class="card"><a href="05-成员/01_TextField_搜索.png" target="_blank"><img loading="lazy" src="05-成员/01_TextField_搜索.png" alt="搜索"></a>
+<figcaption><span class="no">1</span><b>搜索</b>
+<span class="role">TextField</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/02_PopUpButton_筛选.png" target="_blank"><img loading="lazy" src="05-成员/02_PopUpButton_筛选.png" alt="筛选"></a>
+<figcaption><span class="no">2</span><b>筛选</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/03_Button_新建_Agent.png" target="_blank"><img loading="lazy" src="05-成员/03_Button_新建_Agent.png" alt="新建_Agent"></a>
+<figcaption><span class="no">3</span><b>新建_Agent</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/04_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/04_Group_空.png" alt="空"></a>
+<figcaption><span class="no">4</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/05_Button_整体规划·阿规_-_整体规划与调度.png" target="_blank"><img loading="lazy" src="05-成员/05_Button_整体规划·阿规_-_整体规划与调度.png" alt="整体规划·阿规_-_整体规划与调度"></a>
+<figcaption><span class="no">5</span><b>整体规划·阿规_-_整体规划与调度</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/06_Button_整体规划·阿规_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/06_Button_整体规划·阿规_新建或指派任务.png" alt="整体规划·阿规_新建或指派任务"></a>
+<figcaption><span class="no">6</span><b>整体规划·阿规_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/07_Button_整体规划·阿规_对话.png" target="_blank"><img loading="lazy" src="05-成员/07_Button_整体规划·阿规_对话.png" alt="整体规划·阿规_对话"></a>
+<figcaption><span class="no">7</span><b>整体规划·阿规_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=6bb762c0-b3fd-4b0f-b93f-dc13fbd9b13c</span></figcaption></figure><figure class="card"><a href="05-成员/08_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/08_Group_空.png" alt="空"></a>
+<figcaption><span class="no">8</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=d24414fb-0c46-460e-9eb6-3fbf</span></figcaption></figure><figure class="card"><a href="05-成员/09_Button_测试·阿测_-_系统测试_Agent.png" target="_blank"><img loading="lazy" src="05-成员/09_Button_测试·阿测_-_系统测试_Agent.png" alt="测试·阿测_-_系统测试_Agent"></a>
+<figcaption><span class="no">9</span><b>测试·阿测_-_系统测试_Agent</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=d24414fb-0c46-460e-9eb6-3fbf</span></figcaption></figure><figure class="card"><a href="05-成员/10_Button_测试·阿测_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/10_Button_测试·阿测_新建或指派任务.png" alt="测试·阿测_新建或指派任务"></a>
+<figcaption><span class="no">10</span><b>测试·阿测_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=d24414fb-0c46-460e-9eb6-3fbf</span></figcaption></figure><figure class="card"><a href="05-成员/11_Button_测试·阿测_对话.png" target="_blank"><img loading="lazy" src="05-成员/11_Button_测试·阿测_对话.png" alt="测试·阿测_对话"></a>
+<figcaption><span class="no">11</span><b>测试·阿测_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=d24414fb-0c46-460e-9eb6-3fbf6b1d2e79</span></figcaption></figure><figure class="card"><a href="05-成员/12_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/12_Group_空.png" alt="空"></a>
+<figcaption><span class="no">12</span><b>空</b>
+<span class="role">Group</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/13_Button_测试验收·阿验_-_测试与验收助手.png" target="_blank"><img loading="lazy" src="05-成员/13_Button_测试验收·阿验_-_测试与验收助手.png" alt="测试验收·阿验_-_测试与验收助手"></a>
+<figcaption><span class="no">13</span><b>测试验收·阿验_-_测试与验收助手</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/14_Button_测试验收·阿验_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/14_Button_测试验收·阿验_新建或指派任务.png" alt="测试验收·阿验_新建或指派任务"></a>
+<figcaption><span class="no">14</span><b>测试验收·阿验_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="05-成员/15_Button_测试验收·阿验_对话.png" target="_blank"><img loading="lazy" src="05-成员/15_Button_测试验收·阿验_对话.png" alt="测试验收·阿验_对话"></a>
+<figcaption><span class="no">15</span><b>测试验收·阿验_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=14d10328-0b54-4887-a5b2-386bf6964b4d</span></figcaption></figure><figure class="card"><a href="05-成员/16_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/16_Group_空.png" alt="空"></a>
+<figcaption><span class="no">16</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=b7ce4b56-c9c7-4e75-b123-c9e7</span></figcaption></figure><figure class="card"><a href="05-成员/17_Button_成本与利润·阿利_-_成本与利润率管控专家.png" target="_blank"><img loading="lazy" src="05-成员/17_Button_成本与利润·阿利_-_成本与利润率管控专家.png" alt="成本与利润·阿利_-_成本与利润率管控专家"></a>
+<figcaption><span class="no">17</span><b>成本与利润·阿利_-_成本与利润率管控专家</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=b7ce4b56-c9c7-4e75-b123-c9e7</span></figcaption></figure><figure class="card"><a href="05-成员/18_Button_成本与利润·阿利_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/18_Button_成本与利润·阿利_新建或指派任务.png" alt="成本与利润·阿利_新建或指派任务"></a>
+<figcaption><span class="no">18</span><b>成本与利润·阿利_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=b7ce4b56-c9c7-4e75-b123-c9e7</span></figcaption></figure><figure class="card"><a href="05-成员/19_Button_成本与利润·阿利_对话.png" target="_blank"><img loading="lazy" src="05-成员/19_Button_成本与利润·阿利_对话.png" alt="成本与利润·阿利_对话"></a>
+<figcaption><span class="no">19</span><b>成本与利润·阿利_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=b7ce4b56-c9c7-4e75-b123-c9e7be35997d</span></figcaption></figure><figure class="card"><a href="05-成员/20_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/20_Group_空.png" alt="空"></a>
+<figcaption><span class="no">20</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=e01c6ae8-db8f-47eb-859f-9b7a</span></figcaption></figure><figure class="card"><a href="05-成员/21_Button_大师_-_解决方案工程师.png" target="_blank"><img loading="lazy" src="05-成员/21_Button_大师_-_解决方案工程师.png" alt="大师_-_解决方案工程师"></a>
+<figcaption><span class="no">21</span><b>大师_-_解决方案工程师</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=e01c6ae8-db8f-47eb-859f-9b7a</span></figcaption></figure><figure class="card"><a href="05-成员/22_Button_大师_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/22_Button_大师_新建或指派任务.png" alt="大师_新建或指派任务"></a>
+<figcaption><span class="no">22</span><b>大师_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=e01c6ae8-db8f-47eb-859f-9b7a</span></figcaption></figure><figure class="card"><a href="05-成员/23_Button_大师_对话.png" target="_blank"><img loading="lazy" src="05-成员/23_Button_大师_对话.png" alt="大师_对话"></a>
+<figcaption><span class="no">23</span><b>大师_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=e01c6ae8-db8f-47eb-859f-9b7ae03bc4b1</span></figcaption></figure><figure class="card"><a href="05-成员/24_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/24_Group_空.png" alt="空"></a>
+<figcaption><span class="no">24</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4a20502d-ccbd-44b3-8965-ab95</span></figcaption></figure><figure class="card"><a href="05-成员/25_Button_调研·阿研_-_需求调研_Agent.png" target="_blank"><img loading="lazy" src="05-成员/25_Button_调研·阿研_-_需求调研_Agent.png" alt="调研·阿研_-_需求调研_Agent"></a>
+<figcaption><span class="no">25</span><b>调研·阿研_-_需求调研_Agent</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4a20502d-ccbd-44b3-8965-ab95</span></figcaption></figure><figure class="card"><a href="05-成员/26_Button_调研·阿研_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/26_Button_调研·阿研_新建或指派任务.png" alt="调研·阿研_新建或指派任务"></a>
+<figcaption><span class="no">26</span><b>调研·阿研_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4a20502d-ccbd-44b3-8965-ab95</span></figcaption></figure><figure class="card"><a href="05-成员/27_Button_调研·阿研_对话.png" target="_blank"><img loading="lazy" src="05-成员/27_Button_调研·阿研_对话.png" alt="调研·阿研_对话"></a>
+<figcaption><span class="no">27</span><b>调研·阿研_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=4a20502d-ccbd-44b3-8965-ab95ee138609</span></figcaption></figure><figure class="card"><a href="05-成员/28_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/28_Group_空.png" alt="空"></a>
+<figcaption><span class="no">28</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4009071a-1ce0-44cc-88eb-74ef</span></figcaption></figure><figure class="card"><a href="05-成员/29_Button_分析·阿析_-_需求分析_Agent.png" target="_blank"><img loading="lazy" src="05-成员/29_Button_分析·阿析_-_需求分析_Agent.png" alt="分析·阿析_-_需求分析_Agent"></a>
+<figcaption><span class="no">29</span><b>分析·阿析_-_需求分析_Agent</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4009071a-1ce0-44cc-88eb-74ef</span></figcaption></figure><figure class="card"><a href="05-成员/30_Button_分析·阿析_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/30_Button_分析·阿析_新建或指派任务.png" alt="分析·阿析_新建或指派任务"></a>
+<figcaption><span class="no">30</span><b>分析·阿析_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=4009071a-1ce0-44cc-88eb-74ef</span></figcaption></figure><figure class="card"><a href="05-成员/31_Button_分析·阿析_对话.png" target="_blank"><img loading="lazy" src="05-成员/31_Button_分析·阿析_对话.png" alt="分析·阿析_对话"></a>
+<figcaption><span class="no">31</span><b>分析·阿析_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=4009071a-1ce0-44cc-88eb-74efe0e4e106</span></figcaption></figure><figure class="card"><a href="05-成员/32_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/32_Group_空.png" alt="空"></a>
+<figcaption><span class="no">32</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5015123a-58d9-448c-a9bb-6a28</span></figcaption></figure><figure class="card"><a href="05-成员/33_Button_风险预警·阿警_-_风险预警专家.png" target="_blank"><img loading="lazy" src="05-成员/33_Button_风险预警·阿警_-_风险预警专家.png" alt="风险预警·阿警_-_风险预警专家"></a>
+<figcaption><span class="no">33</span><b>风险预警·阿警_-_风险预警专家</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5015123a-58d9-448c-a9bb-6a28</span></figcaption></figure><figure class="card"><a href="05-成员/34_Button_风险预警·阿警_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/34_Button_风险预警·阿警_新建或指派任务.png" alt="风险预警·阿警_新建或指派任务"></a>
+<figcaption><span class="no">34</span><b>风险预警·阿警_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5015123a-58d9-448c-a9bb-6a28</span></figcaption></figure><figure class="card"><a href="05-成员/35_Button_风险预警·阿警_对话.png" target="_blank"><img loading="lazy" src="05-成员/35_Button_风险预警·阿警_对话.png" alt="风险预警·阿警_对话"></a>
+<figcaption><span class="no">35</span><b>风险预警·阿警_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=5015123a-58d9-448c-a9bb-6a286c51be58</span></figcaption></figure><figure class="card"><a href="05-成员/36_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/36_Group_空.png" alt="空"></a>
+<figcaption><span class="no">36</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=9236cfe6-87f1-4e3a-a086-13a1</span></figcaption></figure><figure class="card"><a href="05-成员/37_Button_复盘沉淀·阿复_-_复盘与沉淀助手.png" target="_blank"><img loading="lazy" src="05-成员/37_Button_复盘沉淀·阿复_-_复盘与沉淀助手.png" alt="复盘沉淀·阿复_-_复盘与沉淀助手"></a>
+<figcaption><span class="no">37</span><b>复盘沉淀·阿复_-_复盘与沉淀助手</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=9236cfe6-87f1-4e3a-a086-13a1</span></figcaption></figure><figure class="card"><a href="05-成员/38_Button_复盘沉淀·阿复_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/38_Button_复盘沉淀·阿复_新建或指派任务.png" alt="复盘沉淀·阿复_新建或指派任务"></a>
+<figcaption><span class="no">38</span><b>复盘沉淀·阿复_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=9236cfe6-87f1-4e3a-a086-13a1</span></figcaption></figure><figure class="card"><a href="05-成员/39_Button_复盘沉淀·阿复_对话.png" target="_blank"><img loading="lazy" src="05-成员/39_Button_复盘沉淀·阿复_对话.png" alt="复盘沉淀·阿复_对话"></a>
+<figcaption><span class="no">39</span><b>复盘沉淀·阿复_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=9236cfe6-87f1-4e3a-a086-13a14c5fba78</span></figcaption></figure><figure class="card"><a href="05-成员/40_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/40_Group_空.png" alt="空"></a>
+<figcaption><span class="no">40</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=7f523c40-2f5c-4c16-b1a3-f8c0</span></figcaption></figure><figure class="card"><a href="05-成员/41_Button_管理·阿管_-_项目管理_Agent.png" target="_blank"><img loading="lazy" src="05-成员/41_Button_管理·阿管_-_项目管理_Agent.png" alt="管理·阿管_-_项目管理_Agent"></a>
+<figcaption><span class="no">41</span><b>管理·阿管_-_项目管理_Agent</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=7f523c40-2f5c-4c16-b1a3-f8c0</span></figcaption></figure><figure class="card"><a href="05-成员/42_Button_管理·阿管_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/42_Button_管理·阿管_新建或指派任务.png" alt="管理·阿管_新建或指派任务"></a>
+<figcaption><span class="no">42</span><b>管理·阿管_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=7f523c40-2f5c-4c16-b1a3-f8c0</span></figcaption></figure><figure class="card"><a href="05-成员/43_Button_管理·阿管_对话.png" target="_blank"><img loading="lazy" src="05-成员/43_Button_管理·阿管_对话.png" alt="管理·阿管_对话"></a>
+<figcaption><span class="no">43</span><b>管理·阿管_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=7f523c40-2f5c-4c16-b1a3-f8c0c206747d</span></figcaption></figure><figure class="card"><a href="05-成员/44_Group_空.png" target="_blank"><img loading="lazy" src="05-成员/44_Group_空.png" alt="空"></a>
+<figcaption><span class="no">44</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5ee13e25-5b2b-4aef-a8cb-602f</span></figcaption></figure><figure class="card"><a href="05-成员/45_Button_规划·阿规_-_项目规划_Agent.png" target="_blank"><img loading="lazy" src="05-成员/45_Button_规划·阿规_-_项目规划_Agent.png" alt="规划·阿规_-_项目规划_Agent"></a>
+<figcaption><span class="no">45</span><b>规划·阿规_-_项目规划_Agent</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5ee13e25-5b2b-4aef-a8cb-602f</span></figcaption></figure><figure class="card"><a href="05-成员/46_Button_规划·阿规_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/46_Button_规划·阿规_新建或指派任务.png" alt="规划·阿规_新建或指派任务"></a>
+<figcaption><span class="no">46</span><b>规划·阿规_新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5ee13e25-5b2b-4aef-a8cb-602f</span></figcaption></figure><figure class="card"><a href="05-成员/47_Button_规划·阿规_对话.png" target="_blank"><img loading="lazy" src="05-成员/47_Button_规划·阿规_对话.png" alt="规划·阿规_对话"></a>
+<figcaption><span class="no">47</span><b>规划·阿规_对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=5ee13e25-5b2b-4aef-a8cb-602f7251ee17</span></figcaption></figure><figure class="card"><a href="05-成员/48_Button_展开.png" target="_blank"><img loading="lazy" src="05-成员/48_Button_展开.png" alt="展开"></a>
+<figcaption><span class="no">48</span><b>展开</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=5ee13e25-5b2b-4aef-a8cb-602f</span></figcaption></figure><figure class="card"><a href="05-成员/49_Button_关闭.png" target="_blank"><img loading="lazy" src="05-成员/49_Button_关闭.png" alt="关闭"></a>
+<figcaption><span class="no">49</span><b>关闭</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all</span></figcaption></figure><figure class="card"><a href="05-成员/50_PopUpButton_更改_Agent_头像.png" target="_blank"><img loading="lazy" src="05-成员/50_PopUpButton_更改_Agent_头像.png" alt="更改_Agent_头像"></a>
+<figcaption><span class="no">50</span><b>更改_Agent_头像</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all（按坐标点击）</span></figcaption></figure><figure class="card"><a href="05-成员/51_Button_名称.png" target="_blank"><img loading="lazy" src="05-成员/51_Button_名称.png" alt="名称"></a>
+<figcaption><span class="no">51</span><b>名称</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all（按坐标点击）</span></figcaption></figure><figure class="card"><a href="05-成员/52_Button_职位或角色.png" target="_blank"><img loading="lazy" src="05-成员/52_Button_职位或角色.png" alt="职位或角色"></a>
+<figcaption><span class="no">52</span><b>职位或角色</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all（按坐标点击）</span></figcaption></figure><figure class="card"><a href="05-成员/53_Button_暂无描述.png" target="_blank"><img loading="lazy" src="05-成员/53_Button_暂无描述.png" alt="暂无描述"></a>
+<figcaption><span class="no">53</span><b>暂无描述</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all（按坐标点击）</span></figcaption></figure><figure class="card"><a href="05-成员/54_Button_编辑可见性与成员权限.png" target="_blank"><img loading="lazy" src="05-成员/54_Button_编辑可见性与成员权限.png" alt="编辑可见性与成员权限"></a>
+<figcaption><span class="no">54</span><b>编辑可见性与成员权限</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/55_Button_新建或指派任务.png" target="_blank"><img loading="lazy" src="05-成员/55_Button_新建或指派任务.png" alt="新建或指派任务"></a>
+<figcaption><span class="no">55</span><b>新建或指派任务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/56_Button_对话.png" target="_blank"><img loading="lazy" src="05-成员/56_Button_对话.png" alt="对话"></a>
+<figcaption><span class="no">56</span><b>对话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?agentId=6bb762c0-b3fd-4b0f-b93f-dc13fbd9b13c</span></figcaption></figure><figure class="card"><a href="05-成员/57_Button_添加到收藏.png" target="_blank"><img loading="lazy" src="05-成员/57_Button_添加到收藏.png" alt="添加到收藏"></a>
+<figcaption><span class="no">57</span><b>添加到收藏</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/58_PopUpButton_更多操作.png" target="_blank"><img loading="lazy" src="05-成员/58_PopUpButton_更多操作.png" alt="更多操作"></a>
+<figcaption><span class="no">58</span><b>更多操作</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/59_Button_设置.png" target="_blank"><img loading="lazy" src="05-成员/59_Button_设置.png" alt="设置"></a>
+<figcaption><span class="no">59</span><b>设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/60_Button_运行历史_1.png" target="_blank"><img loading="lazy" src="05-成员/60_Button_运行历史_1.png" alt="运行历史_1"></a>
+<figcaption><span class="no">60</span><b>运行历史_1</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/61_Button_任务_1.png" target="_blank"><img loading="lazy" src="05-成员/61_Button_任务_1.png" alt="任务_1"></a>
+<figcaption><span class="no">61</span><b>任务_1</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/62_Button_指令_定义这个_Agent_的身份和工作风格。这些指.png" target="_blank"><img loading="lazy" src="05-成员/62_Button_指令_定义这个_Agent_的身份和工作风格。这些指.png" alt="指令_定义这个_Agent_的身份和工作风格。这些指令会注入到每个任务的_Agent_上"></a>
+<figcaption><span class="no">62</span><b>指令_定义这个_Agent_的身份和工作风格。这些指令会注入到每个任务的_Agent_上</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/63_Button_触发器_·_IM_集成_集成飞书、企业微信、钉钉、微.png" target="_blank"><img loading="lazy" src="05-成员/63_Button_触发器_·_IM_集成_集成飞书、企业微信、钉钉、微.png" alt="触发器_·_IM_集成_集成飞书、企业微信、钉钉、微信等_IM_工具_HiFox"></a>
+<figcaption><span class="no">63</span><b>触发器_·_IM_集成_集成飞书、企业微信、钉钉、微信等_IM_工具_HiFox</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/64_Button_工具_·_知识库_·_MCP_设置_Agent_可以.png" target="_blank"><img loading="lazy" src="05-成员/64_Button_工具_·_知识库_·_MCP_设置_Agent_可以.png" alt="工具_·_知识库_·_MCP_设置_Agent_可以使用的外部应用数据、工具和_MCP"></a>
+<figcaption><span class="no">64</span><b>工具_·_知识库_·_MCP_设置_Agent_可以使用的外部应用数据、工具和_MCP</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/65_Button_机器_·_Runtime_·_工作目录_设置_Run.png" target="_blank"><img loading="lazy" src="05-成员/65_Button_机器_·_Runtime_·_工作目录_设置_Run.png" alt="机器_·_Runtime_·_工作目录_设置_Runtime_的环境变量、自定义参数、并"></a>
+<figcaption><span class="no">65</span><b>机器_·_Runtime_·_工作目录_设置_Runtime_的环境变量、自定义参数、并</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/66_Button_Git_仓库_·_Git_设置_设置_Agent_需.png" target="_blank"><img loading="lazy" src="05-成员/66_Button_Git_仓库_·_Git_设置_设置_Agent_需.png" alt="Git_仓库_·_Git_设置_设置_Agent_需要读写的代码仓库_无"></a>
+<figcaption><span class="no">66</span><b>Git_仓库_·_Git_设置_设置_Agent_需要读写的代码仓库_无</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/67_Button_技能_(Skills)_设置_Agent_可以使用的.png" target="_blank"><img loading="lazy" src="05-成员/67_Button_技能_(Skills)_设置_Agent_可以使用的.png" alt="技能_(Skills)_设置_Agent_可以使用的技能_无"></a>
+<figcaption><span class="no">67</span><b>技能_(Skills)_设置_Agent_可以使用的技能_无</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure><figure class="card"><a href="05-成员/68_Button_自动化_指派给该_Agent_的定时与事件驱动自动化.png" target="_blank"><img loading="lazy" src="05-成员/68_Button_自动化_指派给该_Agent_的定时与事件驱动自动化.png" alt="自动化_指派给该_Agent_的定时与事件驱动自动化_无"></a>
+<figcaption><span class="no">68</span><b>自动化_指派给该_Agent_的定时与事件驱动自动化_无</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/people?contact=group%3Aagents-all&amp;agentSettings=6bb762c0-b3fd-4b0f-b93f-dc13</span></figcaption></figure></div>
+</section><section id="06-设置">
+<h2>06-设置 <span class="cnt">32 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/computers</p>
+<div class="grid"><figure class="card overview"><a href="06-设置/00_页面总览.png" target="_blank"><img loading="lazy" src="06-设置/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 06-设置 时的完整界面</span></figcaption></figure><figure class="card"><a href="06-设置/01_Button_组织设置.png" target="_blank"><img loading="lazy" src="06-设置/01_Button_组织设置.png" alt="组织设置"></a>
+<figcaption><span class="no">1</span><b>组织设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/general（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/02_Button_空间.png" target="_blank"><img loading="lazy" src="06-设置/02_Button_空间.png" alt="空间"></a>
+<figcaption><span class="no">2</span><b>空间</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/03_Button_成员.png" target="_blank"><img loading="lazy" src="06-设置/03_Button_成员.png" alt="成员"></a>
+<figcaption><span class="no">3</span><b>成员</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/people（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/04_Button_Agents.png" target="_blank"><img loading="lazy" src="06-设置/04_Button_Agents.png" alt="Agents"></a>
+<figcaption><span class="no">4</span><b>Agents</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/agents（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/05_Button_小队.png" target="_blank"><img loading="lazy" src="06-设置/05_Button_小队.png" alt="小队"></a>
+<figcaption><span class="no">5</span><b>小队</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/crews（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/06_Button_机器.png" target="_blank"><img loading="lazy" src="06-设置/06_Button_机器.png" alt="机器"></a>
+<figcaption><span class="no">6</span><b>机器</b>
+<span class="role">Button</span>
+<span class="res same">同页（浮层/抽屉/无跳转）（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/07_Button_工作空间.png" target="_blank"><img loading="lazy" src="06-设置/07_Button_工作空间.png" alt="工作空间"></a>
+<figcaption><span class="no">7</span><b>工作空间</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/XING（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/08_Button_项目空间-JNjcy.png" target="_blank"><img loading="lazy" src="06-设置/08_Button_项目空间-JNjcy.png" alt="项目空间-JNjcy"></a>
+<figcaption><span class="no">8</span><b>项目空间-JNjcy</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/JCY（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/09_Button_项目空间-远联化工.png" target="_blank"><img loading="lazy" src="06-设置/09_Button_项目空间-远联化工.png" alt="项目空间-远联化工"></a>
+<figcaption><span class="no">9</span><b>项目空间-远联化工</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/OPS（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/10_Button_项目运行监控.png" target="_blank"><img loading="lazy" src="06-设置/10_Button_项目运行监控.png" alt="项目运行监控"></a>
+<figcaption><span class="no">10</span><b>项目运行监控</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/XMYXJK（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/11_Button_知识抽取.png" target="_blank"><img loading="lazy" src="06-设置/11_Button_知识抽取.png" alt="知识抽取"></a>
+<figcaption><span class="no">11</span><b>知识抽取</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/ZSCQ（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/12_Button_创建空间.png" target="_blank"><img loading="lazy" src="06-设置/12_Button_创建空间.png" alt="创建空间"></a>
+<figcaption><span class="no">12</span><b>创建空间</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/ZSCQ（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/13_Button_任务标签.png" target="_blank"><img loading="lazy" src="06-设置/13_Button_任务标签.png" alt="任务标签"></a>
+<figcaption><span class="no">13</span><b>任务标签</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/spaces/ZSCQ/labels</span></figcaption></figure><figure class="card"><a href="06-设置/14_Button_任务状态.png" target="_blank"><img loading="lazy" src="06-设置/14_Button_任务状态.png" alt="任务状态"></a>
+<figcaption><span class="no">14</span><b>任务状态</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/statuses（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/15_Button_任务关联类型.png" target="_blank"><img loading="lazy" src="06-设置/15_Button_任务关联类型.png" alt="任务关联类型"></a>
+<figcaption><span class="no">15</span><b>任务关联类型</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/link-types（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/16_Button_自定义字段.png" target="_blank"><img loading="lazy" src="06-设置/16_Button_自定义字段.png" alt="自定义字段"></a>
+<figcaption><span class="no">16</span><b>自定义字段</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/custom-fields（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/17_Button_Git_仓库_&amp;_Git_设置.png" target="_blank"><img loading="lazy" src="06-设置/17_Button_Git_仓库_&amp;_Git_设置.png" alt="Git_仓库_&amp;_Git_设置"></a>
+<figcaption><span class="no">17</span><b>Git_仓库_&amp;_Git_设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/git-settings（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/18_Button_个人资料.png" target="_blank"><img loading="lazy" src="06-设置/18_Button_个人资料.png" alt="个人资料"></a>
+<figcaption><span class="no">18</span><b>个人资料</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/19_Button_刷新机器.png" target="_blank"><img loading="lazy" src="06-设置/19_Button_刷新机器.png" alt="刷新机器"></a>
+<figcaption><span class="no">19</span><b>刷新机器</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/20_Button_连接新机器.png" target="_blank"><img loading="lazy" src="06-设置/20_Button_连接新机器.png" alt="连接新机器"></a>
+<figcaption><span class="no">20</span><b>连接新机器</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/21_Group_空.png" target="_blank"><img loading="lazy" src="06-设置/21_Group_空.png" alt="空"></a>
+<figcaption><span class="no">21</span><b>空</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/22_Button_xinghen_(本机)_可用_·_34m_Open.png" target="_blank"><img loading="lazy" src="06-设置/22_Button_xinghen_(本机)_可用_·_34m_Open.png" alt="xinghen_(本机)_可用_·_34m_OpenCode_Codex_Hermes_"></a>
+<figcaption><span class="no">22</span><b>xinghen_(本机)_可用_·_34m_OpenCode_Codex_Hermes_</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/23_Image_OpenCode.png" target="_blank"><img loading="lazy" src="06-设置/23_Image_OpenCode.png" alt="OpenCode"></a>
+<figcaption><span class="no">23</span><b>OpenCode</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/24_Image_Codex.png" target="_blank"><img loading="lazy" src="06-设置/24_Image_Codex.png" alt="Codex"></a>
+<figcaption><span class="no">24</span><b>Codex</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/25_Image_Hermes.png" target="_blank"><img loading="lazy" src="06-设置/25_Image_Hermes.png" alt="Hermes"></a>
+<figcaption><span class="no">25</span><b>Hermes</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/26_Image_Pi.png" target="_blank"><img loading="lazy" src="06-设置/26_Image_Pi.png" alt="Pi"></a>
+<figcaption><span class="no">26</span><b>Pi</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/27_Image_ZCode.png" target="_blank"><img loading="lazy" src="06-设置/27_Image_ZCode.png" alt="ZCode"></a>
+<figcaption><span class="no">27</span><b>ZCode</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/28_Image_2_more_runtime_providers__.png" target="_blank"><img loading="lazy" src="06-设置/28_Image_2_more_runtime_providers__.png" alt="2_more_runtime_providers__DeepSeek_Harness,_"></a>
+<figcaption><span class="no">28</span><b>2_more_runtime_providers__DeepSeek_Harness,_</b>
+<span class="role">Image</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/29_Button_重新检测可用_Runtime.png" target="_blank"><img loading="lazy" src="06-设置/29_Button_重新检测可用_Runtime.png" alt="重新检测可用_Runtime"></a>
+<figcaption><span class="no">29</span><b>重新检测可用_Runtime</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/30_Button_重启服务.png" target="_blank"><img loading="lazy" src="06-设置/30_Button_重启服务.png" alt="重启服务"></a>
+<figcaption><span class="no">30</span><b>重启服务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/31_Button_停止服务.png" target="_blank"><img loading="lazy" src="06-设置/31_Button_停止服务.png" alt="停止服务"></a>
+<figcaption><span class="no">31</span><b>停止服务</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure><figure class="card"><a href="06-设置/32_PopUpButton_更多操作.png" target="_blank"><img loading="lazy" src="06-设置/32_PopUpButton_更多操作.png" alt="更多操作"></a>
+<figcaption><span class="no">32</span><b>更多操作</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/settings/profile（按坐标点击）</span></figcaption></figure></div>
+</section><section id="07-对话">
+<h2>07-对话 <span class="cnt">28 个可点击项</span></h2>
+<p class="url">https://app.hifox.com/xinghen/conversations/41b7636e-2382-42e4-9529-6e8c8e7c6286?rail=chat</p>
+<div class="grid"><figure class="card overview"><a href="07-对话/00_页面总览.png" target="_blank"><img loading="lazy" src="07-对话/00_页面总览.png" alt="页面总览"></a>
+<figcaption><b>页面总览</b><span class="res">进入 07-对话 时的完整界面</span></figcaption></figure><figure class="card"><a href="07-对话/01_PopUpButton_@小皮_查询现在有哪些项目还没结项.png" target="_blank"><img loading="lazy" src="07-对话/01_PopUpButton_@小皮_查询现在有哪些项目还没结项.png" alt="@小皮_查询现在有哪些项目还没结项"></a>
+<figcaption><span class="no">1</span><b>@小皮_查询现在有哪些项目还没结项</b>
+<span class="role">PopUpButton</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="07-对话/02_Group_空.png" target="_blank"><img loading="lazy" src="07-对话/02_Group_空.png" alt="空"></a>
+<figcaption><span class="no">2</span><b>空</b>
+<span class="role">Group</span>
+<span class="res same">同页（浮层/抽屉/无跳转）</span></figcaption></figure><figure class="card"><a href="07-对话/03_Button_开始新会话.png" target="_blank"><img loading="lazy" src="07-对话/03_Button_开始新会话.png" alt="开始新会话"></a>
+<figcaption><span class="no">3</span><b>开始新会话</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat</span></figcaption></figure><figure class="card"><a href="07-对话/04_Group_状态操作.png" target="_blank"><img loading="lazy" src="07-对话/04_Group_状态操作.png" alt="状态操作"></a>
+<figcaption><span class="no">4</span><b>状态操作</b>
+<span class="role">Group</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/05_PopUpButton_更多操作.png" target="_blank"><img loading="lazy" src="07-对话/05_PopUpButton_更多操作.png" alt="更多操作"></a>
+<figcaption><span class="no">5</span><b>更多操作</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat</span></figcaption></figure><figure class="card"><a href="07-对话/06_Button_从收藏移除.png" target="_blank"><img loading="lazy" src="07-对话/06_Button_从收藏移除.png" alt="从收藏移除"></a>
+<figcaption><span class="no">6</span><b>从收藏移除</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat</span></figcaption></figure><figure class="card"><a href="07-对话/07_Button_设置.png" target="_blank"><img loading="lazy" src="07-对话/07_Button_设置.png" alt="设置"></a>
+<figcaption><span class="no">7</span><b>设置</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat&amp;crew</span></figcaption></figure><figure class="card"><a href="07-对话/08_Button_打开产物侧栏.png" target="_blank"><img loading="lazy" src="07-对话/08_Button_打开产物侧栏.png" alt="打开产物侧栏"></a>
+<figcaption><span class="no">8</span><b>打开产物侧栏</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat&amp;crew</span></figcaption></figure><figure class="card"><a href="07-对话/09_Button_跳转到消息：@小皮_查询现在有哪些项目还没结项.png" target="_blank"><img loading="lazy" src="07-对话/09_Button_跳转到消息：@小皮_查询现在有哪些项目还没结项.png" alt="跳转到消息：@小皮_查询现在有哪些项目还没结项"></a>
+<figcaption><span class="no">9</span><b>跳转到消息：@小皮_查询现在有哪些项目还没结项</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/10_Button_跳转到消息：查询crvm的项目.png" target="_blank"><img loading="lazy" src="07-对话/10_Button_跳转到消息：查询crvm的项目.png" alt="跳转到消息：查询crvm的项目"></a>
+<figcaption><span class="no">10</span><b>跳转到消息：查询crvm的项目</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/11_Button_跳转到消息：@小皮_重新测试.png" target="_blank"><img loading="lazy" src="07-对话/11_Button_跳转到消息：@小皮_重新测试.png" alt="跳转到消息：@小皮_重新测试"></a>
+<figcaption><span class="no">11</span><b>跳转到消息：@小皮_重新测试</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/12_Button_跳转到消息：这是查询的那个菜单的功能.png" target="_blank"><img loading="lazy" src="07-对话/12_Button_跳转到消息：这是查询的那个菜单的功能.png" alt="跳转到消息：这是查询的那个菜单的功能"></a>
+<figcaption><span class="no">12</span><b>跳转到消息：这是查询的那个菜单的功能</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/13_Button_跳转到消息：按照部门统计未结项项目的数量.png" target="_blank"><img loading="lazy" src="07-对话/13_Button_跳转到消息：按照部门统计未结项项目的数量.png" alt="跳转到消息：按照部门统计未结项项目的数量"></a>
+<figcaption><span class="no">13</span><b>跳转到消息：按照部门统计未结项项目的数量</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/14_Button_跳转到消息：通过crvm_mcp_查询待办任务列表.png" target="_blank"><img loading="lazy" src="07-对话/14_Button_跳转到消息：通过crvm_mcp_查询待办任务列表.png" alt="跳转到消息：通过crvm_mcp_查询待办任务列表"></a>
+<figcaption><span class="no">14</span><b>跳转到消息：通过crvm_mcp_查询待办任务列表</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/15_Button_跳转到消息：新建一个定时任务，自动的检测我的待办事项.png" target="_blank"><img loading="lazy" src="07-对话/15_Button_跳转到消息：新建一个定时任务，自动的检测我的待办事项.png" alt="跳转到消息：新建一个定时任务，自动的检测我的待办事项，出现新的待办事项时，自动将其加到我"></a>
+<figcaption><span class="no">15</span><b>跳转到消息：新建一个定时任务，自动的检测我的待办事项，出现新的待办事项时，自动将其加到我</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/16_Row_空.png" target="_blank"><img loading="lazy" src="07-对话/16_Row_空.png" alt="空"></a>
+<figcaption><span class="no">16</span><b>空</b>
+<span class="role">Row</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/17_Cell_空.png" target="_blank"><img loading="lazy" src="07-对话/17_Cell_空.png" alt="空"></a>
+<figcaption><span class="no">17</span><b>空</b>
+<span class="role">Cell</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/18_Button_复制_Agent_回复.png" target="_blank"><img loading="lazy" src="07-对话/18_Button_复制_Agent_回复.png" alt="复制_Agent_回复"></a>
+<figcaption><span class="no">18</span><b>复制_Agent_回复</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/19_Button_引用.png" target="_blank"><img loading="lazy" src="07-对话/19_Button_引用.png" alt="引用"></a>
+<figcaption><span class="no">19</span><b>引用</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/20_Button_分享.png" target="_blank"><img loading="lazy" src="07-对话/20_Button_分享.png" alt="分享"></a>
+<figcaption><span class="no">20</span><b>分享</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/21_Button_复制.png" target="_blank"><img loading="lazy" src="07-对话/21_Button_复制.png" alt="复制"></a>
+<figcaption><span class="no">21</span><b>复制</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/22_Button_编辑消息.png" target="_blank"><img loading="lazy" src="07-对话/22_Button_编辑消息.png" alt="编辑消息"></a>
+<figcaption><span class="no">22</span><b>编辑消息</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/23_Button_已完成_10_分_10_秒.png" target="_blank"><img loading="lazy" src="07-对话/23_Button_已完成_10_分_10_秒.png" alt="已完成_10_分_10_秒"></a>
+<figcaption><span class="no">23</span><b>已完成_10_分_10_秒</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/24_PopUpButton_原始数据.png" target="_blank"><img loading="lazy" src="07-对话/24_PopUpButton_原始数据.png" alt="原始数据"></a>
+<figcaption><span class="no">24</span><b>原始数据</b>
+<span class="role">PopUpButton</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/25_Button_运行_HiFox_CLI：查看帮助、运行_HiFox.png" target="_blank"><img loading="lazy" src="07-对话/25_Button_运行_HiFox_CLI：查看帮助、运行_HiFox.png" alt="运行_HiFox_CLI：查看帮助、运行_HiFox_CLI：查看登录状态_等_6_项操"></a>
+<figcaption><span class="no">25</span><b>运行_HiFox_CLI：查看帮助、运行_HiFox_CLI：查看登录状态_等_6_项操</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/26_Button_mcp.crvm.crvm_auth_check、运.png" target="_blank"><img loading="lazy" src="07-对话/26_Button_mcp.crvm.crvm_auth_check、运.png" alt="mcp.crvm.crvm_auth_check、运行_HiFox_CLI：查看帮助_等"></a>
+<figcaption><span class="no">26</span><b>mcp.crvm.crvm_auth_check、运行_HiFox_CLI：查看帮助_等</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/27_Button_运行命令、运行_HiFox_CLI：查看运行记录日志.png" target="_blank"><img loading="lazy" src="07-对话/27_Button_运行命令、运行_HiFox_CLI：查看运行记录日志.png" alt="运行命令、运行_HiFox_CLI：查看运行记录日志"></a>
+<figcaption><span class="no">27</span><b>运行命令、运行_HiFox_CLI：查看运行记录日志</b>
+<span class="role">Button</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat（按坐标点</span></figcaption></figure><figure class="card"><a href="07-对话/28_TextArea_你想处理什么？.png" target="_blank"><img loading="lazy" src="07-对话/28_TextArea_你想处理什么？.png" alt="你想处理什么？"></a>
+<figcaption><span class="no">28</span><b>你想处理什么？</b>
+<span class="role">TextArea</span>
+<span class="res jump">跳转 → /xinghen/conversations/new?crewId=8a41a125-fcf0-48eb-af67-cb1f9d130bd4&amp;rail=chat</span></figcaption></figure></div>
+</section></main>
+<footer>生成时间 2026-12-11 22:14 · 已跳过：外部应用集成、导入与导出、技能市场页、退出登录、删除/清空等破坏性操作</footer>
+</body></html>

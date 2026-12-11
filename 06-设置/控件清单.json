@@ -1,0 +1,303 @@
+{
+  "module" : "06-设置",
+  "url" : "https://app.hifox.com/xinghen/computers",
+  "items" : [
+    {
+      "label" : "组织设置",
+      "role" : "AXButton",
+      "w" : 264,
+      "h" : 28,
+      "no" : 1,
+      "x" : 131,
+      "y" : 155
+    },
+    {
+      "role" : "AXButton",
+      "no" : 2,
+      "y" : 185,
+      "w" : 264,
+      "h" : 28,
+      "x" : 131,
+      "label" : "空间"
+    },
+    {
+      "role" : "AXButton",
+      "no" : 3,
+      "x" : 131,
+      "y" : 215,
+      "h" : 28,
+      "w" : 264,
+      "label" : "成员"
+    },
+    {
+      "w" : 264,
+      "no" : 4,
+      "x" : 131,
+      "y" : 343,
+      "h" : 28,
+      "role" : "AXButton",
+      "label" : "Agents"
+    },
+    {
+      "y" : 373,
+      "label" : "小队",
+      "w" : 264,
+      "h" : 28,
+      "x" : 131,
+      "no" : 5,
+      "role" : "AXButton"
+    },
+    {
+      "h" : 28,
+      "w" : 264,
+      "no" : 6,
+      "label" : "机器",
+      "y" : 403,
+      "x" : 131,
+      "role" : "AXButton"
+    },
+    {
+      "x" : 131,
+      "y" : 479,
+      "h" : 28,
+      "no" : 7,
+      "w" : 264,
+      "role" : "AXButton",
+      "label" : "工作空间"
+    },
+    {
+      "h" : 28,
+      "y" : 509,
+      "role" : "AXButton",
+      "w" : 264,
+      "x" : 131,
+      "label" : "项目空间-JNjcy",
+      "no" : 8
+    },
+    {
+      "x" : 131,
+      "h" : 28,
+      "y" : 539,
+      "w" : 264,
+      "label" : "项目空间-远联化工",
+      "no" : 9,
+      "role" : "AXButton"
+    },
+    {
+      "label" : "项目运行监控",
+      "w" : 264,
+      "h" : 28,
+      "role" : "AXButton",
+      "y" : 569,
+      "x" : 131,
+      "no" : 10
+    },
+    {
+      "role" : "AXButton",
+      "x" : 131,
+      "w" : 264,
+      "h" : 28,
+      "y" : 599,
+      "no" : 11,
+      "label" : "知识抽取"
+    },
+    {
+      "y" : 629,
+      "no" : 12,
+      "x" : 131,
+      "w" : 264,
+      "h" : 28,
+      "role" : "AXButton",
+      "label" : "创建空间"
+    },
+    {
+      "x" : 131,
+      "no" : 13,
+      "role" : "AXButton",
+      "label" : "任务标签",
+      "y" : 705,
+      "w" : 264,
+      "h" : 28
+    },
+    {
+      "no" : 14,
+      "w" : 264,
+      "h" : 28,
+      "role" : "AXButton",
+      "x" : 131,
+      "label" : "任务状态",
+      "y" : 735
+    },
+    {
+      "no" : 15,
+      "w" : 264,
+      "label" : "任务关联类型",
+      "role" : "AXButton",
+      "x" : 131,
+      "y" : 765,
+      "h" : 28
+    },
+    {
+      "x" : 131,
+      "y" : 795,
+      "no" : 16,
+      "w" : 264,
+      "h" : 28,
+      "label" : "自定义字段",
+      "role" : "AXButton"
+    },
+    {
+      "w" : 264,
+      "role" : "AXButton",
+      "y" : 825,
+      "h" : 28,
+      "no" : 17,
+      "label" : "Git 仓库 & Git 设置",
+      "x" : 131
+    },
+    {
+      "x" : 131,
+      "w" : 264,
+      "h" : 23,
+      "y" : 901,
+      "role" : "AXButton",
+      "no" : 18,
+      "label" : "个人资料"
+    },
+    {
+      "w" : 32,
+      "h" : 32,
+      "role" : "AXButton",
+      "y" : 123,
+      "x" : 1283,
+      "label" : "刷新机器",
+      "no" : 19
+    },
+    {
+      "role" : "AXButton",
+      "y" : 123,
+      "h" : 32,
+      "w" : 114,
+      "no" : 20,
+      "label" : "连接新机器",
+      "x" : 1323
+    },
+    {
+      "role" : "AXGroup",
+      "w" : 1001,
+      "y" : 243,
+      "h" : 66,
+      "x" : 436,
+      "label" : "",
+      "no" : 21
+    },
+    {
+      "w" : 709,
+      "no" : 22,
+      "h" : 38,
+      "role" : "AXButton",
+      "y" : 255,
+      "label" : "xinghen (本机) 可用 · 34m OpenCode Codex Hermes Pi ZCode 2 more runtime providers: DeepSeek Harness, Custom-070139670627 正在此处运行 · 7 个 Runtime 可执行任务。",
+      "x" : 452
+    },
+    {
+      "x" : 732,
+      "y" : 257,
+      "w" : 16,
+      "no" : 23,
+      "label" : "OpenCode",
+      "h" : 16,
+      "role" : "AXImage"
+    },
+    {
+      "no" : 24,
+      "w" : 16,
+      "y" : 257,
+      "role" : "AXImage",
+      "label" : "Codex",
+      "x" : 752,
+      "h" : 16
+    },
+    {
+      "w" : 16,
+      "x" : 772,
+      "no" : 25,
+      "label" : "Hermes",
+      "h" : 16,
+      "role" : "AXImage",
+      "y" : 257
+    },
+    {
+      "w" : 16,
+      "label" : "Pi",
+      "role" : "AXImage",
+      "y" : 257,
+      "x" : 792,
+      "no" : 26,
+      "h" : 16
+    },
+    {
+      "role" : "AXImage",
+      "no" : 27,
+      "label" : "ZCode",
+      "y" : 257,
+      "w" : 16,
+      "x" : 812,
+      "h" : 16
+    },
+    {
+      "no" : 28,
+      "role" : "AXImage",
+      "y" : 257,
+      "x" : 832,
+      "label" : "2 more runtime providers: DeepSeek Harness, Custom-070139670627",
+      "w" : 15,
+      "h" : 16
+    },
+    {
+      "x" : 1164,
+      "role" : "AXGroup",
+      "w" : 257,
+      "label" : "",
+      "h" : 28,
+      "y" : 262,
+      "no" : 29
+    },
+    {
+      "y" : 262,
+      "role" : "AXButton",
+      "w" : 29,
+      "label" : "重新检测可用 Runtime",
+      "no" : 30,
+      "x" : 1164,
+      "h" : 28
+    },
+    {
+      "no" : 31,
+      "label" : "重启服务",
+      "role" : "AXButton",
+      "h" : 28,
+      "y" : 262,
+      "w" : 91,
+      "x" : 1200
+    },
+    {
+      "h" : 28,
+      "role" : "AXButton",
+      "no" : 32,
+      "x" : 1296,
+      "y" : 262,
+      "w" : 91,
+      "label" : "停止服务"
+    },
+    {
+      "label" : "更多操作",
+      "role" : "AXPopUpButton",
+      "x" : 1393,
+      "y" : 262,
+      "h" : 28,
+      "no" : 33,
+      "w" : 28
+    }
+  ]
+}
